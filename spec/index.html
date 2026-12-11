@@ -83,9 +83,11 @@ table.plain { border-spacing: 0px; padding: 0px ; border-collapse: collapse ; }
 
 
 th.major    { background-color: #005a9c;
-                  color: white; }
-.subHeading { text-align: left;
-                  background-color: #CCCCCC; }
+              color: white; }
+.darkmode th.major { color: #C0C0C0; }
+.subHeading { text-align: left; background-color: #CCCCCC; }
+.darkmode .subHeading { background-color: #808080; }
+
 th, td      { padding: 3px; }
 td      { font-size: 85%; }
 th a:link   { text-decoration: none; }
@@ -266,7 +268,6 @@ pre.code    { font-family: monospace; font-size: 100%; margin: 0 ; }
 /* References to the Rdf Data Model */
 span.rdfDM  { color: #11d; }
 
-
 /* Truth Table */
   .truth    { font-family: monospace; }
   .error    { color: #ff1f1f; }
@@ -282,14 +283,14 @@ span.rdfDM  { color: #11d; }
 /* Casting table */
 table.casting   { font-size: x-small; }
 
-.castY  { background-color: #7FFF7F;
-                  color: black; }
+.castY  { background-color: #7FFF7F; color: black; }
+.darkmode .castY { background-color: #408840; color: #C0C0C0; }
 
-.castN  { background-color: #FF7F7F;
-                  color: black; }
+.castN  { background-color: #FF7F7F; color: black; }
+.darkmode .castN { background-color: #884040; color: #C0C0C0; }
 
-.castM  { background-color: white;
-                  color: black; }
+.castM  { background-color: white; color: black; }
+.darkmode .castM { background-color: #606060; color: #C0C0C0; }
 
 span.cancast:hover { background-color: #ffa;
                      color: black; }
