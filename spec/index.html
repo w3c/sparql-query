@@ -96,7 +96,12 @@ th a:hover  { background-color:#FFFF99;
 pre.prototype   { background-color:#f7f8ff;
                   border:thin solid #8888aa;
                   margin: 1em 1em 1em 0em ; }
+.darkmode pre.prototype { background-color: #1c1c32;
+                          color: #ddd; }
 .return, .type  { color: #177 }
+.darkmode .return,
+.darkmode .type { color: #7dcccc; }
+.darkmode pre.prototype .operator { color: #ddd; }
 
 /* Definitions */
 .defn       { margin-left:0 ; margin-right: 2ex; 
@@ -106,6 +111,8 @@ pre.prototype   { background-color:#f7f8ff;
                   padding: 1ex 2ex 0.5ex 2ex ; /* top, right, bottom, left */
                   page-break-inside: avoid ;
                   background-color: #F0F8F8 ; }
+.darkmode .defn { background-color: #1c2e2e;
+                  color: #ddd; }
 div.defn p  { margin-top: 1ex ; margin-bottom: 1.5ex ;}
 div.defn ul { margin-top: 1ex ; margin-bottom: 1.5ex ; }
 span.definedTerm    {font-weight: bold;}
@@ -118,6 +125,8 @@ div.grammarExtract
                   page-break-inside: avoid ;
                   background-color: #F8F8F8 ;
                   width: fit-content; }
+.darkmode div.grammarExtract { background-color: #2a2a2a;
+                               color: #ddd; }
 
 /* Examples */
 pre.data    { border: thin solid #88AA88;
@@ -185,6 +194,32 @@ div.algExample {  border: thin solid #888888;
 div.algExample1 { padding:0.5em ; background-color: #F0F0FF ; }
 div.algExample2 { padding:0.5em ; margin-top: 0.5em ; background-color: #F0FFF0 ; }
 
+/* Dark mode examples */
+.darkmode pre.data,
+.darkmode pre.dataExcerpt {
+              background-color: #1e3324;
+              color: #ddd; }
+.darkmode .query,
+.darkmode .queryExcerpt {
+              background-color: #1c1c32;
+              color: #ddd; }
+.darkmode .query .operator { color: #ddd; }
+.darkmode .result {
+              background-color: #2a2a2a;
+              color: #ddd; }
+.darkmode .result table td,
+.darkmode .result table th { border-color: #888888; }
+.darkmode pre.data code.hljs,
+.darkmode .result code.hljs {
+              background-color: transparent;
+              color: #ddd; }
+.darkmode div.algExample1 {
+              background-color: #1c1c32;
+              color: #ddd; }
+.darkmode div.algExample2 {
+              background-color: #1e3324;
+              color: #ddd; }
+
 /* Grammar Mark-up */
 .operator   { color: #3f3f5f; }
 .function   { color: #3f3f5f; }
@@ -235,8 +270,13 @@ span.rdfDM  { color: #11d; }
 /* Truth Table */
   .truth    { font-family: monospace; }
   .error    { color: #ff1f1f; }
+  .darkmode .error { color: #ff8080; }
   table.truthTable td   { text-align: center; font-family: monospace; }
   table.truthTable th   { background-color: #dfdfdf; }
+  .darkmode table.truthTable th { background-color: #2a2a2a;
+                                  color: #ddd; }
+  .darkmode table.truthTable td,
+  .darkmode table.truthTable th { border-color: #888888; }
   table.truthTable tbody th { font-weight: normal; font-family: monospace; }
 
 /* Casting table */
