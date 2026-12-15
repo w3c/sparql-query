@@ -2952,10 +2952,10 @@ SELECT (sum(?x) AS ?total) {
         <p>Each of these operators uses the property path expression to try to find a connection
           between subject and object, using the path step a number of times, as restricted by the
           operator.</p>
-        <p>For example, finding all the the possible types of a resource, including supertypes of
+        <p>For example, finding all the possible types of a resource, including supertypes of
           resources, can be achieved with:</p>
         <pre class="query nohighlight">
-PREFIX  rdfs:   &lt;http://www.w3.org/2000/01/rdf-schema#&gt; . 
+PREFIX  rdfs:   &lt;http://www.w3.org/2000/01/rdf-schema#&gt;
 PREFIX  rdf:    &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt;
 SELECT ?x ?type
 { 
@@ -4526,7 +4526,7 @@ WHERE
             a binding in the query solution.</p>
           <p>The scoping for <code>(expr AS v)</code> applies immediately. In <code>SELECT</code>
             expressions, the variable may be used in an expression later in the same
-            <code>SELECT</code> clause and may not be be assigned again in the same <code>SELECT</code>
+            <code>SELECT</code> clause and may not be assigned again in the same <code>SELECT</code>
             clause.</p>
           <p>Example:</p>
           <div class="exampleGroup">
@@ -11742,7 +11742,7 @@ _:x rdf:type xsd:decimal .
                 used as <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF terms</a>
                 or as in
                 <a href="#rPrefixDecl" class="monoplain">PREFIX</a>,
-                or <a href="#rPrefixDecl" class="monoplain">BASE</a> declarations
+                or <a href="#rBaseDecl" class="monoplain">BASE</a> declarations
               </td>
               <td>yes</td>
               <td>no</td>
