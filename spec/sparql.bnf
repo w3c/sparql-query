@@ -133,91 +133,91 @@ NumericExpression         ::= AdditiveExpression
 AdditiveExpression        ::= MultiplicativeExpression ( '+' MultiplicativeExpression | '-' MultiplicativeExpression | ( NumericLiteralPositive | NumericLiteralNegative ) ( ( '*' UnaryExpression ) | ( '/' UnaryExpression ) )* )*
 MultiplicativeExpression  ::= UnaryExpression ( '*' UnaryExpression | '/' UnaryExpression )*
 UnaryExpression           ::= '!' UnaryExpression 
-                          |   '+' PrimaryExpression 
-                          |   '-' PrimaryExpression 
-                          |   PrimaryExpression
+                            | '+' PrimaryExpression 
+                            | '-' PrimaryExpression 
+                            | PrimaryExpression
 PrimaryExpression         ::= BrackettedExpression | BuiltInCall | iriOrFunction | RDFLiteral | NumericLiteral | BooleanLiteral | Var | ExprTripleTerm
 ExprTripleTerm            ::= '<<(' ExprTripleTermSubject Verb ExprTripleTermObject ')>>'
 ExprTripleTermSubject     ::= iri | Var
 ExprTripleTermObject      ::= iri | RDFLiteral | NumericLiteral | BooleanLiteral | Var | ExprTripleTerm
 BrackettedExpression      ::= '(' Expression ')'
 BuiltInCall               ::= Aggregate 
-                          |   'STR' '(' Expression ')' 
-                          |   'LANG' '(' Expression ')' 
-                          |   'LANGMATCHES' '(' Expression ',' Expression ')' 
-                          |   'LANGDIR' '(' Expression ')' 
-                          |   'DATATYPE' '(' Expression ')' 
-                          |   'BOUND' '(' Var ')' 
-                          |   'IRI' '(' Expression ')' 
-                          |   'URI' '(' Expression ')' 
-                          |   'BNODE' ( '(' Expression ')' | NIL ) 
-                          |   'RAND' NIL 
-                          |   'ABS' '(' Expression ')' 
-                          |   'CEIL' '(' Expression ')' 
-                          |   'FLOOR' '(' Expression ')' 
-                          |   'ROUND' '(' Expression ')' 
-                          |   'CONCAT' ExpressionList 
-                          |   SubstringExpression 
-                          |   'STRLEN' '(' Expression ')' 
-                          |   StrReplaceExpression 
-                          |   'UCASE' '(' Expression ')' 
-                          |   'LCASE' '(' Expression ')' 
-                          |   'ENCODE_FOR_URI' '(' Expression ')' 
-                          |   'CONTAINS' '(' Expression ',' Expression ')' 
-                          |   'STRSTARTS' '(' Expression ',' Expression ')' 
-                          |   'STRENDS' '(' Expression ',' Expression ')' 
-                          |   'STRBEFORE' '(' Expression ',' Expression ')' 
-                          |   'STRAFTER' '(' Expression ',' Expression ')' 
-                          |   'YEAR' '(' Expression ')' 
-                          |   'MONTH' '(' Expression ')' 
-                          |   'DAY' '(' Expression ')' 
-                          |   'HOURS' '(' Expression ')' 
-                          |   'MINUTES' '(' Expression ')' 
-                          |   'SECONDS' '(' Expression ')' 
-                          |   'TIMEZONE' '(' Expression ')' 
-                          |   'TZ' '(' Expression ')' 
-                          |   'NOW' NIL 
-                          |   'UUID' NIL 
-                          |   'STRUUID' NIL 
-                          |   'MD5' '(' Expression ')' 
-                          |   'SHA1' '(' Expression ')' 
-                          |   'SHA256' '(' Expression ')' 
-                          |   'SHA384' '(' Expression ')' 
-                          |   'SHA512' '(' Expression ')' 
-                          |   'COALESCE' ExpressionList 
-                          |   'IF' '(' Expression ',' Expression ',' Expression ')' 
-                          |   'STRLANG' '(' Expression ',' Expression ')' 
-                          |   'STRLANGDIR' '(' Expression ',' Expression ',' Expression ')' 
-                          |   'STRDT' '(' Expression ',' Expression ')' 
-                          |   'sameTerm' '(' Expression ',' Expression ')' 
-                          |   'isIRI' '(' Expression ')' 
-                          |   'isURI' '(' Expression ')' 
-                          |   'isBLANK' '(' Expression ')' 
-                          |   'isLITERAL' '(' Expression ')' 
-                          |   'isNUMERIC' '(' Expression ')' 
-                          |   'hasLANG' '(' Expression ')' 
-                          |   'hasLANGDIR' '(' Expression ')' 
-                          |   RegexExpression 
-                          |   ExistsFunc 
-                          |   NotExistsFunc 
-                          |   'isTRIPLE' '(' Expression ')' 
-                          |   'TRIPLE' '(' Expression ',' Expression ',' Expression ')' 
-                          |   'SUBJECT' '(' Expression ')' 
-                          |   'PREDICATE' '(' Expression ')' 
-                          |   'OBJECT' '(' Expression ')'
+                            | 'STR' '(' Expression ')' 
+                            | 'LANG' '(' Expression ')' 
+                            | 'LANGMATCHES' '(' Expression ',' Expression ')' 
+                            | 'LANGDIR' '(' Expression ')' 
+                            | 'DATATYPE' '(' Expression ')' 
+                            | 'BOUND' '(' Var ')' 
+                            | 'IRI' '(' Expression ')' 
+                            | 'URI' '(' Expression ')' 
+                            | 'BNODE' ( '(' Expression ')' | NIL ) 
+                            | 'RAND' NIL 
+                            | 'ABS' '(' Expression ')' 
+                            | 'CEIL' '(' Expression ')' 
+                            | 'FLOOR' '(' Expression ')' 
+                            | 'ROUND' '(' Expression ')' 
+                            | 'CONCAT' ExpressionList 
+                            | SubstringExpression 
+                            | 'STRLEN' '(' Expression ')' 
+                            | StrReplaceExpression 
+                            | 'UCASE' '(' Expression ')' 
+                            | 'LCASE' '(' Expression ')' 
+                            | 'ENCODE_FOR_URI' '(' Expression ')' 
+                            | 'CONTAINS' '(' Expression ',' Expression ')' 
+                            | 'STRSTARTS' '(' Expression ',' Expression ')' 
+                            | 'STRENDS' '(' Expression ',' Expression ')' 
+                            | 'STRBEFORE' '(' Expression ',' Expression ')' 
+                            | 'STRAFTER' '(' Expression ',' Expression ')' 
+                            | 'YEAR' '(' Expression ')' 
+                            | 'MONTH' '(' Expression ')' 
+                            | 'DAY' '(' Expression ')' 
+                            | 'HOURS' '(' Expression ')' 
+                            | 'MINUTES' '(' Expression ')' 
+                            | 'SECONDS' '(' Expression ')' 
+                            | 'TIMEZONE' '(' Expression ')' 
+                            | 'TZ' '(' Expression ')' 
+                            | 'NOW' NIL 
+                            | 'UUID' NIL 
+                            | 'STRUUID' NIL 
+                            | 'MD5' '(' Expression ')' 
+                            | 'SHA1' '(' Expression ')' 
+                            | 'SHA256' '(' Expression ')' 
+                            | 'SHA384' '(' Expression ')' 
+                            | 'SHA512' '(' Expression ')' 
+                            | 'COALESCE' ExpressionList 
+                            | 'IF' '(' Expression ',' Expression ',' Expression ')' 
+                            | 'STRLANG' '(' Expression ',' Expression ')' 
+                            | 'STRLANGDIR' '(' Expression ',' Expression ',' Expression ')' 
+                            | 'STRDT' '(' Expression ',' Expression ')' 
+                            | 'sameTerm' '(' Expression ',' Expression ')' 
+                            | 'isIRI' '(' Expression ')' 
+                            | 'isURI' '(' Expression ')' 
+                            | 'isBLANK' '(' Expression ')' 
+                            | 'isLITERAL' '(' Expression ')' 
+                            | 'isNUMERIC' '(' Expression ')' 
+                            | 'hasLANG' '(' Expression ')' 
+                            | 'hasLANGDIR' '(' Expression ')' 
+                            | RegexExpression 
+                            | ExistsFunc 
+                            | NotExistsFunc 
+                            | 'isTRIPLE' '(' Expression ')' 
+                            | 'TRIPLE' '(' Expression ',' Expression ',' Expression ')' 
+                            | 'SUBJECT' '(' Expression ')' 
+                            | 'PREDICATE' '(' Expression ')' 
+                            | 'OBJECT' '(' Expression ')'
 RegexExpression           ::= 'REGEX' '(' Expression ',' Expression ( ',' Expression )? ')'
 SubstringExpression       ::= 'SUBSTR' '(' Expression ',' Expression ( ',' Expression )? ')'
 StrReplaceExpression      ::= 'REPLACE' '(' Expression ',' Expression ',' Expression ( ',' Expression )? ')'
 ExistsFunc                ::= 'EXISTS' GroupGraphPattern
 NotExistsFunc             ::= 'NOT' 'EXISTS' GroupGraphPattern
 Aggregate                 ::= ( 'COUNT' '(' 'DISTINCT'? ( '*' 
-                          |   Expression ) ')' 
-                          |   'SUM' '(' 'DISTINCT'? Expression ')' 
-                          |   'MIN' '(' 'DISTINCT'? Expression ')' 
-                          |   'MAX' '(' 'DISTINCT'? Expression ')' 
-                          |   'AVG' '(' 'DISTINCT'? Expression ')' 
-                          |   'SAMPLE' '(' 'DISTINCT'? Expression ')' 
-                          |   'GROUP_CONCAT' '(' 'DISTINCT'? Expression ( ';' 'SEPARATOR' '=' String )? ')' )
+                            | Expression ) ')' 
+                            | 'SUM' '(' 'DISTINCT'? Expression ')' 
+                            | 'MIN' '(' 'DISTINCT'? Expression ')' 
+                            | 'MAX' '(' 'DISTINCT'? Expression ')' 
+                            | 'AVG' '(' 'DISTINCT'? Expression ')' 
+                            | 'SAMPLE' '(' 'DISTINCT'? Expression ')' 
+                            | 'GROUP_CONCAT' '(' 'DISTINCT'? Expression ( ';' 'SEPARATOR' '=' String )? ')' )
 iriOrFunction             ::= iri ArgList?
 RDFLiteral                ::= String ( LANG_DIR | '^^' iri )?
 NumericLiteral            ::= NumericLiteralUnsigned | NumericLiteralPositive | NumericLiteralNegative
@@ -259,19 +259,19 @@ NIL                       ::= '(' WS* ')'
 WS                        ::= #x20 | #x9 | #xD | #xA
 ANON                      ::= '['  WS* ']'
 PN_CHARS_BASE             ::= [A-Z] 
-                          |   [a-z] 
-                          |   [#x00C0-#x00D6] 
-                          |   [#x00D8-#x00F6] 
-                          |   [#x00F8-#x02FF] 
-                          |   [#x0370-#x037D] 
-                          |   [#x037F-#x1FFF] 
-                          |   [#x200C-#x200D] 
-                          |   [#x2070-#x218F] 
-                          |   [#x2C00-#x2FEF] 
-                          |   [#x3001-#xD7FF] 
-                          |   [#xF900-#xFDCF] 
-                          |   [#xFDF0-#xFFFD] 
-                          |   [#x10000-#xEFFFF]
+                            | [a-z] 
+                            | [#x00C0-#x00D6] 
+                            | [#x00D8-#x00F6] 
+                            | [#x00F8-#x02FF] 
+                            | [#x0370-#x037D] 
+                            | [#x037F-#x1FFF] 
+                            | [#x200C-#x200D] 
+                            | [#x2070-#x218F] 
+                            | [#x2C00-#x2FEF] 
+                            | [#x3001-#xD7FF] 
+                            | [#xF900-#xFDCF] 
+                            | [#xFDF0-#xFFFD] 
+                            | [#x10000-#xEFFFF]
 PN_CHARS_U                ::= PN_CHARS_BASE | '_'
 VARNAME                   ::= ( PN_CHARS_U  | [0-9] ) ( PN_CHARS_U | [0-9] | #x00B7 | [#x0300-#x036F] | [#x203F-#x2040] )*
 PN_CHARS                  ::= PN_CHARS_U | '-' | [0-9] | #x00B7 | [#x0300-#x036F] | [#x203F-#x2040]
