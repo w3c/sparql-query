@@ -13989,13 +13989,7 @@ _:x rdf:type xsd:decimal .
       </ul>
     </section>
     
-    <!-- BODY -->
-    <section id="privacy">
-      <h2>Privacy Considerations</h2>
-      <p>TODO</p>
-    </section>
-
-    <section id="security">
+    <section id="security" class="appendix informative">
       <h2>Security Considerations</h2>
       <p>SPARQL queries using FROM, FROM NAMED, or GRAPH may cause the specified URI to be
           dereferenced. This may cause additional use of network, disk or CPU resources along with
@@ -14016,10 +14010,21 @@ _:x rdf:type xsd:decimal .
           IRIs in the data. Further information about matching of similar characters can be found in
           [[[UTR36]]] [[UTR36]] and [[[RFC3987]]] [[RFC3987]] Section 8.</p>
     </section>
-    
-    <section id="internationalization">
-      <h2>Internationalization Considerations</h2>
-      <p>TODO</p>                
+
+    <section id="privacy" class="appendix informative">
+      <h2>Privacy Considerations</h2>
+      <p>
+        A SPARQL Query can provide access to data where there is an expression
+        of personally identifiable information (PII).  Systems providing SPARQL
+        queries with access to such information are advised to carefully consider
+        the needs and use of publishing such information. In particular, systems
+        may need to meet applicable regulations for regions the data is expected
+        to be consumed and potentially revealed, such as
+        <a href="https://gdpr.eu/">GDPR</a> and
+        <a href="https://oag.ca.gov/privacy/ccpa">CCPA</a>,
+        and particularly whether authorization measures are needed
+        for access to the data.
+      </p>
     </section>
 
     <section id="index"></section>
