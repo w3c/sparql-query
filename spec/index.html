@@ -3548,6 +3548,7 @@ WHERE {
           <b>Example 1:</b>
           <pre class="data nohighlight">
 PREFIX dc: &lt;http://purl.org/dc/elements/1.1/&gt;
+PREFIX foaf: &lt;http://xmlns.com/foaf/0.1/&gt;
 
 &lt;http://example.org/bob&gt;    dc:publisher  "Bob" .
 &lt;http://example.org/alice&gt;  dc:publisher  "Alice" .
@@ -3594,7 +3595,7 @@ GRAPH &lt;http://example.org/bob&gt; {
 
 GRAPH &lt;http://example.org/alice&gt; {
     _:a foaf:name "Alice" .
-    _:a foaf:mbox &lt;mailto:alice@work.example&gt; .
+    _:a foaf:mbox &lt;mailto:alice@work.example.org&gt; .
 }
           </pre>
           <p>In an RDF merge, blank nodes in the merged graph are not shared with blank nodes from
