@@ -12034,7 +12034,7 @@ _:x rdf:type xsd:decimal .
           </li>
         </ol>
 
-        <!-- GRAMMAR -->
+<!-- GRAMMAR -->
 <div class="grammarTable">
   <table><tbody>
 
@@ -12133,7 +12133,7 @@ _:x rdf:type xsd:decimal .
         <td class="gRuleLabel">[14]</td>
         <td class="gRuleHead"><span class="doc-ref" id="rAskQuery">AskQuery</span></td>
         <td class="gProd">::=</td>
-        <td class="gRuleBody"><span class="token">'ASK'</span> <a href="#rDatasetClause">DatasetClause</a>* <a href="#rWhereClause">WhereClause</a> <a href="#rSolutionModifier">SolutionModifier</a></td>
+        <td class="gRuleBody"><span class="token">'ASK'</span> <a href="#rDatasetClause">DatasetClause</a>* <a href="#rWhereClause">WhereClause</a></td>
       </tr>
 
       <tr>
@@ -13762,9 +13762,12 @@ _:x rdf:type xsd:decimal .
       </tr>
   </tbody></table>
 </div>
-        <!-- GRAMMAR -->
+<!-- GRAMMAR -->
 
-        <p>A text version of this grammar is available <a href="sparql.bnf">here</a>.</p>
+        <p>
+          A text version of this grammar is available in
+          <a href="sparql.bnf">sparql.bnf</a>.
+        </p>
 
       </section>
     </section>
@@ -13984,6 +13987,7 @@ _:x rdf:type xsd:decimal .
               <li><a href="https://www.w3.org/2013/sparql-errata#errata-query-23">errata-query-23</a>:
                 Fix inconsistencies between <a href="#defn_aggMin">`MIN`</a> and <a href="#defn_aggMax">`MAX`</a>.</li>
               <li>Grammar rule `UnaryExpression` to allow `!!`.</li>
+              <li>Remove `SolutionModifiers` from `ASK`.</li>
             </ul>
         </li>
       </ul>
