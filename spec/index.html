@@ -591,7 +591,7 @@ span.cancast:hover { background-color: #ffa;
 
           <p>
             Blank node identifiers are 
-            <a data-cite="?RDF12-CONCEPTS#note-bnode-id">part of
+            <a data-cite="?RDF12-CONCEPTS#note-bnode-id" data-noindex>part of
             SPARQL and RDF concrete serializations</a>.
             In this document, the syntax form "<code>_:abc</code>" is used where the
             <a data-cite="RDF12-CONCEPTS#dfn-blank-node-identifier">blank node identifier</a> 
@@ -1090,7 +1090,7 @@ WHERE   {
             </table>
           </div>
         </div>
-        <p>The regular expression language is <a data-cite="XPATH-FUNCTIONS-31#regex-syntax">defined by XQuery
+        <p>The regular expression language is <a data-cite="XPATH-FUNCTIONS-31#regex-syntax" data-noindex>defined by XQuery
             and XPath Functions and Operators</a> and is based on
           <a data-cite="XMLSCHEMA11-2#dt-regex">XML Schema Regular Expressions</a>.</p>
       </section>
@@ -1472,7 +1472,7 @@ _:b0  :p        "v" .
           </p>
           <p class="note">Reification using triple terms is a concept distinct from the
             <a data-cite="RDF12-SEMANTICS#Reif">Reification vocabulary</a> originally
-            defined in <a data-cite="RDF-MT#Reif">RDF Semantics</a>.
+            defined in <a data-cite="RDF-MT#Reif" data-noindex>RDF Semantics</a>.
             While both concepts describe a representation of an RDF triple using components,
             RDF 1.2 and SPARQL 1.2 have a dedicated <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
             which can be used with the `rdf:reifies` predicate.
@@ -1765,7 +1765,7 @@ _:b0  :p        "v" .
           </p>
           <p class="note">
             Even though the version label strings in SPARQL are the same
-            as <a data-cite="RDF12-CONCEPTS#defined-version-labels">the version labels defined by
+            as <a data-cite="RDF12-CONCEPTS#defined-version-labels" data-noindex>the version labels defined by
             RDF</a>, their meaning is different. Specifically, the SPARQL version labels refer to
             SPARQL syntax and semantics, while the RDF version labels refer to RDF syntax 
             and semantics.
@@ -3536,7 +3536,7 @@ WHERE {
         active graph one of all of the named graphs in the dataset for part of the query.</p>
       <section id="exampleDatasets">
         <h3>Examples of RDF Datasets</h3>
-        <p>The <a data-cite="RDF12-CONCEPTS#dfn-rdf-dataset">definition of RDF Dataset</a> [[RDF12-CONCEPTS]] does not restrict the relationships of named and default
+        <p>The <a data-cite="RDF12-CONCEPTS#dfn-rdf-dataset" data-noindex>definition of RDF Dataset</a> [[RDF12-CONCEPTS]] does not restrict the relationships of named and default
           graphs. Information can be repeated in different graphs; relationships between graphs can be
           exposed. Two useful arrangements are:</p>
         <ul>
@@ -3608,7 +3608,7 @@ GRAPH &lt;http://example.org/alice&gt; {
           <code>FROM</code> clause and the <code>FROM NAMED</code> clause to describe the RDF dataset.
           If a query provides such a dataset description, then it is used in place of any dataset that
           the query service would use if no dataset description is provided in a query. The RDF dataset
-          may also be <a data-cite="SPARQL11-PROTOCOL#">specified in a SPARQL protocol request</a>, in
+          may also be <a data-cite="SPARQL11-PROTOCOL#" data-noindex>specified in a SPARQL protocol request</a>, in
           which case the protocol description overrides any description in the query itself. A query
           service may refuse a query request if the dataset description is not acceptable to the
           service.</p>
@@ -3699,7 +3699,7 @@ FROM NAMED &lt;http://example.org/bob&gt;
             graph, but the relationship between an IRI and a graph in an RDF dataset is indirect. The
             IRI identifies a resource, and the resource is represented by a graph (or, more precisely:
             by a document that serializes a graph). For 
-            <a data-cite="?WEBARCH#intro">further details</a> see [[WEBARCH]].
+            <a data-cite="?WEBARCH#intro" data-noindex>further details</a> see [[WEBARCH]].
           </p>
         </section>
         <section id="specDataset">
@@ -5152,7 +5152,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
         </p>
         <p>
           SPARQL provides a subset of the functions and operators defined by 
-          <a data-cite="XPATH-FUNCTIONS-31#">XPath and XQuery Functions and Operators</a>.
+          <a data-cite="XPATH-FUNCTIONS-31#" data-noindex>XPath and XQuery Functions and Operators</a>.
           The following rules accommodate the differences in the data and execution
           models between XPath/XQuery and SPARQL:
         </p>
@@ -5436,7 +5436,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           <code>fn:not(op:numeric-equal(A, B))</code>. Note that per the XPath definitions,
           <code>fn:not</code> and <code>op:numeric-equal</code> produce an error if their argument is
           an error.</p>
-        <p>The collation for <code>fn:compare</code> is <a data-cite="XPATH-FUNCTIONS-31#collations">defined by
+        <p>The collation for <code>fn:compare</code> is <a data-cite="XPATH-FUNCTIONS-31#collations" data-noindex>defined by
             XPath</a> and identified by
           <code>http://www.w3.org/2005/xpath-functions/collation/codepoint</code>. This collation
           allows for string comparison based on code point values. Codepoint string equivalence can be
@@ -8095,7 +8095,7 @@ WHERE {
             <p>Invokes the XPath <a data-cite="XPATH-FUNCTIONS-31#func-matches">fn:matches</a> function to match
               <code>text</code> against a regular expression <code>pattern</code>. The regular
               expression language is defined in XQuery 1.0 and XPath 2.0 Functions and Operators
-              section <a data-cite="XPATH-FUNCTIONS-31#regex-syntax">7.6.1 Regular Expression Syntax</a>
+              section <a data-cite="XPATH-FUNCTIONS-31#regex-syntax" data-noindex>7.6.1 Regular Expression Syntax</a>
               [[XPATH-FUNCTIONS-31]].</p>
             <div class="exampleGroup">
               <pre class="data nohighlight">
@@ -8699,7 +8699,7 @@ class="name">obj</span>)
           SPARQL imports a subset of the XPath constructor functions defined in
           [[[XPATH-FUNCTIONS-31]]] [[XPATH-FUNCTIONS-31]] in
           section 
-          <a data-cite="XPATH-FUNCTIONS-31#casting-from-primitive-to-primitive"
+          <a data-cite="XPATH-FUNCTIONS-31#casting-from-primitive-to-primitive" data-noindex
           >19.1 Casting from primitive types to primitive types</a>.
           SPARQL constructors include all of the XPath constructors for
           the <a href="#operandDataTypes">SPARQL operand datatypes</a> plus
@@ -13890,7 +13890,7 @@ _:x rdf:type xsd:decimal .
                 <li>Expand the restriction on the use of `*` projection on queries that have implicit grouping.</li>
                 <li>Change escape sequence processing to be processed during parsing, not before. 
                   This aligns SPARQL with 
-                  <a data-cite="RDF12-TURTLE#sec-escapes">escape sequences in Turtle</a>.
+                  <a data-cite="RDF12-TURTLE#sec-escapes" data-noindex>escape sequences in Turtle</a>.
                 </li>
                 <li>
                   Remove blank nodes as possible elements of
