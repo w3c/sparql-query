@@ -18,7 +18,7 @@
         testSuiteURI:         "https://w3c.github.io/rdf-tests/",
         shortName:            "sparql12-query",
         copyrightStart:       "2008",
-         
+
         github:               "https://github.com/w3c/sparql-query",
         wgPublicList:         "public-rdf-star-wg",
 
@@ -29,7 +29,7 @@
         prevRecURI:           "https://www.w3.org/TR/2013/REC-sparql11-query-20130321",
         prevRecShortname:     "sparql11-query",
         previousMaturity:     "REC",
-        
+
         editors: [
            { name: "Olaf Hartig", w3cid: "112469"},
            { name: "Andy Seaborne", w3cid: "29909" },
@@ -44,7 +44,7 @@
         ],
 
         //doJsonLd:     true,
-        
+
         lint: { "no-unused-dfns": false }
       };
     </script>
@@ -57,7 +57,7 @@
 .box     { border: thin solid #888888;
            page-break-inside: avoid ;
            background-color: #F8F8F8 ; padding:1em ;
-           margin-left:0 ; margin-right: 2ex; 
+           margin-left:0 ; margin-right: 2ex;
            margin-top: 0.1ex ; margin-bottom: 0.1ex ;
          }
 
@@ -106,7 +106,7 @@ pre.prototype   { background-color:#f7f8ff;
 .darkmode pre.prototype .operator { color: #ddd; }
 
 /* Definitions */
-.defn       { margin-left:0 ; margin-right: 2ex; 
+.defn       { margin-left:0 ; margin-right: 2ex;
                   margin-top: 0.1ex ; margin-bottom: 0.1ex ;
                   /*border: double 1px #888888; *//* Buggy */
                   border: thin solid #888888;
@@ -123,7 +123,7 @@ div.indentedFormula { margin-left: 5ex ; margin-top: 2mm ; margin-bottom: 2mm ; 
 div.grammarExtract
                 { border: thin solid #888888;
                   padding: 1ex 2ex 1ex 2ex ; /* top, right, bottom, left */
-                  margin: 1em 6em 1em 2em ; 
+                  margin: 1em 6em 1em 2em ;
                   page-break-inside: avoid ;
                   background-color: #F8F8F8 ;
                   width: fit-content; }
@@ -171,12 +171,12 @@ div.result  { font-family: monospace;
 
 .result table    { border-collapse: collapse; }
 .result table td { border-width: 1px ;
-                   border-color : black ; 
+                   border-color : black ;
                    font-family: monospace ;
                    empty-cells: show;
                    padding-left: 1ex ; padding-right: 1ex ;
                    vertical-align:top;
-                   text-align: left ; } 
+                   text-align: left ; }
 /*  spacing: 0 ;*/
 .result table th { border-width: 1px ;
                    font-family: monospace ;
@@ -184,7 +184,7 @@ div.result  { font-family: monospace;
                    empty-cells: show;
                    padding-left: 1ex ; padding-right: 1ex ;
                    vertical-align:top;
-                   text-align:center; } 
+                   text-align:center; }
 
 /* Examples : Algebra */
 div.algExample {  border: thin solid #888888;
@@ -268,7 +268,7 @@ table td, table th { border: 1px solid #444; padding: 0.2em 0.3em; }
 .darkmode .grammar .token { color: #F0F0F0; }
 
 /* End Grammar table */
-      
+
 monoplain { font-family: monospace ; font-size: 100% ; }
 
 table.FAndOTable .token    { color: #00c; }
@@ -343,7 +343,7 @@ span.cancast:hover { background-color: #ffa;
         .result table tr td:nth-child(2n), .result table  tr th:nth-child(2n) { overflow-wrap: anywhere; min-width: 90px; }
         div.result { overflow-x: scroll; width: fit-content; max-width: 100%; }
         pre.query   { margin: 1em 1em 1em 0em; }
-    }                   
+    }
       @media (max-width: 767px) {
         table { word-break: normal; overflow-wrap: anywhere; }
         .FAndOTable { overflow-x: scroll; display: block; max-width: 100% }
@@ -405,7 +405,7 @@ span.cancast:hover { background-color: #ffa;
         </p>
         <p>
           <a href="#basicpatterns">Section 2</a> of the specification introduces the SPARQL query
-          language itself via a series of example queries and query results. 
+          language itself via a series of example queries and query results.
           <a href="#termConstraint">Section 3</a> continues the introduction of the SPARQL query language with
           more examples that demonstrate SPARQL's ability to express constraints on the RDF terms that
           appear in a query's results.
@@ -474,7 +474,7 @@ span.cancast:hover { background-color: #ffa;
           notation.
         </p>
       </section>
-    
+
       <section id="docConventions">
         <h3>Document Conventions</h3>
         <section id="docNamespaces">
@@ -540,10 +540,10 @@ span.cancast:hover { background-color: #ffa;
             </table>
           </div>
           <p>A 'binding' is a pair (<a href="#defn_QueryVariable">variable</a>,
-            <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>). 
+            <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>).
             In this result set, there are three variables:
             <code>x</code>, <code>y</code> and <code>z</code> (shown as column headers). Each solution
-            is shown as one row in the body of the table.&nbsp; Here, there is a single solution, in
+            is shown as one row in the body of the table. Here, there is a single solution, in
             which variable <code>x</code> is bound to <code>"Alice"</code>, variable <code>y</code> is
             bound to <code>&lt;http://example/a&gt;</code>, and variable <code>z</code> is not bound to
             an RDF term. Variables are not required to be bound in a solution.</p>
@@ -572,8 +572,8 @@ span.cancast:hover { background-color: #ffa;
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
             </li>
             <li>
-              <!-- Resolve clash with i18-glossery --> 
-              <a data-cite="RDF12-CONCEPTS#dfn-base-direction" class="lint-ignore">base direction</a> 
+              <!-- Resolve clash with i18-glossery -->
+              <a data-cite="RDF12-CONCEPTS#dfn-base-direction" class="lint-ignore">base direction</a>
             </li>
             <li>
               <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>
@@ -590,12 +590,12 @@ span.cancast:hover { background-color: #ffa;
           </ul>
 
           <p>
-            Blank node identifiers are 
+            Blank node identifiers are
             <a data-cite="?RDF12-CONCEPTS#note-bnode-id">part of
             SPARQL and RDF concrete serializations</a>.
             In this document, the syntax form "<code>_:abc</code>" is used where the
-            <a data-cite="RDF12-CONCEPTS#dfn-blank-node-identifier">blank node identifier</a> 
-            is <code>abc</code>.  and the "<code>_:</code>" is
+            <a data-cite="RDF12-CONCEPTS#dfn-blank-node-identifier">blank node identifier</a>
+            is <code>abc</code> and the "<code>_:</code>" is
             the Turtle and SPARQL syntax used to introduce blank nodes with
             identifiers.
           </p>
@@ -774,7 +774,7 @@ PREFIX xsd:  &lt;http://www.w3.org/2001/XMLSchema#&gt;
         <section id="matchNumber">
           <h4>Matching Literals with Numeric Types</h4>
           <p>Integers in a SPARQL query indicate an RDF literal with the datatype
-            <code>xsd:integer</code>. For example: <code>42</code> is a shortened form of&nbsp;
+            <code>xsd:integer</code>. For example: <code>42</code> is a shortened form of
             <code>"42"^^&lt;http://www.w3.org/2001/XMLSchema#integer&gt;</code>.</p>
           <p>The pattern in the following query has a solution with variable <code>v</code> bound to
             <code>:y</code>.</p>
@@ -911,7 +911,7 @@ WHERE  { ?x foaf:name ?name }
         <h3>Creating Values with Expressions</h3>
         <p>SPARQL 1.2 allows values to be created from complex expressions. The queries below show how
           the <a href="#func-concat">CONCAT</a> function can be used to concatenate first names and
-          last names from FOAF data, then assign the value using an 
+          last names from FOAF data, then assign the value using an
           <a href="#selectExpressions">expression in the <code>SELECT</code> clause</a> and also assign the
           value by using the <a href="#bind">BIND</a> form.</p>
         <div class="exampleGroup">
@@ -1135,7 +1135,7 @@ WHERE   {
         <h3>Other Term Constraints</h3>
         <p>In addition to <span class="type numeric">numeric</span> types, SPARQL supports types
           <code>xsd:string</code>, <code>xsd:boolean</code> and <code>xsd:dateTime</code>
-          (see <a href="#operandDataTypes">Operand Data Types</a>). Section 
+          (see <a href="#operandDataTypes">Operand Data Types</a>). Section
           <a href="#OperatorMapping">Operator Mapping</a> describes the operators and
           section <a href="#SparqlOps">Function Definitions</a> describes
           the functions that can be applied to RDF terms.</p>
@@ -1144,9 +1144,9 @@ WHERE   {
     <section id="sparqlSyntax">
       <h2>SPARQL Syntax</h2>
       <p>
-        This section covers the syntax used by SPARQL for 
+        This section covers the syntax used by SPARQL for
         <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF terms</a>
-        and <a href="#sparqlTriplePatterns">triple patterns</a>. 
+        and <a href="#sparqlTriplePatterns">triple patterns</a>.
         The full grammar is given in <a href="#grammar">section 19</a>.
       </p>
       <section id="syntaxTerms">
@@ -1166,13 +1166,13 @@ WHERE   {
             <p>The <code>PREFIX</code> keyword associates a prefix label with an IRI. A prefixed name
               is a prefix label and a local part, separated by a colon "<code>:</code>". A prefixed
               name is mapped to an IRI by concatenating the IRI associated with the prefix and the
-              local part. The prefix label or the local part may be empty. 
-              Note that <a href="#rPN_LOCAL">SPARQL local names</a> allow leading digits while 
-              <a data-cite="XML-NAMES11#NT-LocalPart">XML local names</a> do not. 
+              local part. The prefix label or the local part may be empty.
+              Note that <a href="#rPN_LOCAL">SPARQL local names</a> allow leading digits while
+              <a data-cite="XML-NAMES11#NT-LocalPart">XML local names</a> do not.
               <a href="#rPN_LOCAL">SPARQL local names</a> also allow the non-alphanumeric
               characters allowed in IRIs via backslash
               character escapes (e.g. <code>ns:id\=123</code>). <a href="#rPN_LOCAL">SPARQL local
-                names</a> have more syntactic restrictions than 
+                names</a> have more syntactic restrictions than
               <a data-cite="CURIE#">CURIE</a>s.</p>
           </section>
           <section id="relIRIs">
@@ -1232,10 +1232,10 @@ book:book1</pre>
           <p>A token matching one of the productions
             <a href="#rINTEGER">INTEGER</a>,
             <a href="#rDECIMAL">DECIMAL</a>,
-            <a href="#rDOUBLE">DOUBLE</a> or 
+            <a href="#rDOUBLE">DOUBLE</a> or
             <a href="#rBooleanLiteral">BooleanLiteral</a> is equivalent to a literal
-            with the lexical value of the token and the corresponding datatype 
-            (<code>xsd:integer</code>, <code>xsd:decimal</code>, 
+            with the lexical value of the token and the corresponding datatype
+            (<code>xsd:integer</code>, <code>xsd:decimal</code>,
             <code>xsd:double</code>, or <code>xsd:boolean</code>).
           </p>
         </section>
@@ -1264,11 +1264,11 @@ book:book1</pre>
           <p>
             A blank node that is used in only one place in the query syntax can be
             indicated with <code>[]</code>. A unique blank node will be used to
-            form the triple pattern. 
+            form the triple pattern.
           </p>
           <p>
             The <code>[:p :v]</code> construct can be used to create triple
-            patterns with a  unique blank node as the subject of contained 
+            patterns with a  unique blank node as the subject of contained
             predicate-object pairs.
           </p>
           <p>The following two forms</p>
@@ -1382,7 +1382,7 @@ foaf:mbox  ?mbox .
           <h4>RDF Collections</h4>
           <p><a data-cite="RDF12-SEMANTICS#collections">RDF collections</a> can be written in triple
             patterns using the syntax "(element1 element2 ...)". The form "<code>()</code>" is an
-            alternative for the IRI 
+            alternative for the IRI
             <code><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil">http://www.w3.org/1999/02/22-rdf-syntax-ns#nil</a></code>.
             When used with collection elements, such as <code>(1 ?x 3 4)</code>, triple patterns with
             blank nodes are allocated for the collection. The blank node at the head of the collection
@@ -1423,7 +1423,7 @@ _:b3  rdf:rest   rdf:nil .
         <section id="abbrevRdfType">
           <h4>rdf:type</h4>
           <p>The keyword "<code>a</code>" can be used as a predicate in a triple pattern and is an
-            alternative for the IRI&nbsp; 
+            alternative for the IRI
             <code><a href="http://www.w3.org/1999/02/22-rdf-syntax-ns#type">http://www.w3.org/1999/02/22-rdf-syntax-ns#type</a></code>.
             This keyword is case-sensitive.</p>
           <pre class="query nohighlight">  
@@ -1468,7 +1468,7 @@ _:b0  :p        "v" .
             as the <a data-cite="RDF12-CONCEPTS#dfn-object">object</a> of a <a data-cite="RDF12-CONCEPTS#dfn-rdf-triple">triple</a>
             with a <a data-cite="RDF12-CONCEPTS#dfn-predicate">predicate</a> of `rdf:reifies`.
             Such a triple is called a <a data-cite="RDF12-CONCEPTS#dfn-reifying-triple">reifying triple</a>.
-            SPARQL provides a shorthand notation for writing triple patterns that are meant to match such <a data-cite="RDF12-CONCEPTS#dfn-reifying-triple">reifying triples</a>.</p>
+            SPARQL provides a shorthand notation for writing triple patterns that are meant to match such <a data-cite="RDF12-CONCEPTS#dfn-reifying-triple">reifying triples</a>.
           </p>
           <p class="note">Reification using triple terms is a concept distinct from the
             <a data-cite="RDF12-SEMANTICS#Reif">Reification vocabulary</a> originally
@@ -1670,7 +1670,7 @@ _:b0  :p        "v" .
                 }
           </pre>
           <p>The annotation syntax may also contain multiple references to
-            <a data-cite="RDF12-CONCEPTS#dfn-reifier">reifiers</a> without annotation blocks, as shown in the example below. Each such a tilde-based construct
+            <a data-cite="RDF12-CONCEPTS#dfn-reifier">reifiers</a> without annotation blocks, as shown in the example below. Each such tilde-based construct
             causes a corresponding reifying triple to be matched.</p>
           <pre class="query nohighlight">
                 VERSION "1.2"
@@ -1749,25 +1749,24 @@ _:b0  :p        "v" .
               }
 </pre>
         <p>
-          <p>
-            The [[[SPARQL12-PROTOCOL]]] also provides a 
-            <a data-cite="sparql12-protocol/#section-version-announcement"
+            The [[[SPARQL12-PROTOCOL]]] also provides a
+            <a data-cite="sparql12-protocol#section-version-announcement"
                >version announcement</a> using the `version` parameter
-            of the <a href=#mediaType>Media Type</a>.
+            of the <a href="#mediaType">Media Type</a>.
             This is considered if there is no `VERSION` directive.
         </p>
 
         <section id="versionLabels">
           <h4>Version Labels</h4>
           <p>
-            A <dfn class="export">SPARQL version label</dfn> is a string that identifies 
+            A <dfn class="export">SPARQL version label</dfn> is a string that identifies
             the syntax and semantics conformance for the SPARQL query.
           </p>
           <p class="note">
             Even though the version label strings in SPARQL are the same
             as <a data-cite="RDF12-CONCEPTS#defined-version-labels">the version labels defined by
             RDF</a>, their meaning is different. Specifically, the SPARQL version labels refer to
-            SPARQL syntax and semantics, while the RDF version labels refer to RDF syntax 
+            SPARQL syntax and semantics, while the RDF version labels refer to RDF syntax
             and semantics.
           </p>
           <table id="tab-version-labels" class="simple">
@@ -1799,7 +1798,7 @@ _:b0  :p        "v" .
           </table>
 
           <p>
-            If a query conforms to version "1.1", it also conforms to version "1.2-basic", 
+            If a query conforms to version "1.1", it also conforms to version "1.2-basic",
             and if a query conforms to version "1.2-basic", it also conforms to version "1.2".
           </p>
           <p>
@@ -1820,15 +1819,15 @@ _:b0  :p        "v" .
           match
         </li>
         <li>
-          <a href="#GroupPatterns">Group Graph Pattern</a>, where a set of graph patterns must all
+          <a href="#GroupPatterns">Group Graph Patterns</a>, where a set of graph patterns must all
           match
         </li>
         <li>
-          <a href="#optionals">Optional Graph patterns</a>, where additional patterns may extend the
+          <a href="#optionals">Optional Graph Patterns</a>, where additional patterns may extend the
           solution
         </li>
         <li>
-          <a href="#alternatives">Alternative Graph Pattern</a>, where two or more possible patterns
+          <a href="#alternatives">Alternative Graph Patterns</a>, where two or more possible patterns
           are tried
         </li>
         <li>
@@ -1840,7 +1839,7 @@ _:b0  :p        "v" .
         patterns, which combine triples patterns, and group graph patterns, which combine all other
         graph patterns.</p>
       <p>The outer-most graph pattern in a query is called the query pattern. It is grammatically
-        identified by <code>GroupGraphPattern</code> in</p>
+        identified by <code>GroupGraphPattern</code>:</p>
       <div class="grammarExtract">
         <div class="grammarTable">
           <table>
@@ -1864,7 +1863,7 @@ _:b0  :p        "v" .
         <section id="bgpBNodeIdentifiers">
           <h4>Blank Node Identifiers</h4>
           <p>When using blank nodes of the form <code>_:abc</code>, identifiers for blank nodes are
-            scoped to the basic graph pattern. A 
+            scoped to the basic graph pattern. A
             <a data-cite="RDF12-CONCEPTS#dfn-blank-node-identifier">blank node identifier</a>
             can only be used in one basic graph pattern in any query.</p>
         </section>
@@ -2024,7 +2023,7 @@ WHERE {}
           <pre class="query nohighlight">
 { { } OPTIONAL { <i>pattern</i> } }
           </pre>
-          <p>The <code>OPTIONAL</code> keyword is left-associative :</p>
+          <p>The <code>OPTIONAL</code> keyword is left-associative:</p>
           <pre class="query nohighlight">
 <i>pattern</i> OPTIONAL { <i>pattern</i> } OPTIONAL { pattern }
           </pre>
@@ -2583,8 +2582,8 @@ SELECT *
         <section id="idp899488">
           <h4>Example: Inner FILTERs</h4>
           <p>Differences also arise because in a filter, variables from the group
-            are <a href="#scopeFilters">in scope</a>. 
-            In this example, the <code>FILTER</code> inside the 
+            are <a href="#scopeFilters">in scope</a>.
+            In this example, the <code>FILTER</code> inside the
             <code>NOT EXISTS</code> has access to the value of <code>?n</code> for the solution being considered.</p>
           <pre class="data nohighlight">
 PREFIX : &lt;http://example.com/&gt;
@@ -2692,7 +2691,7 @@ SELECT * WHERE {
             <tr>
               <td><code><i>elt1</i> | <i>elt2</i></code></td>
               <td>AlternativePath</td>
-              <td>A alternative path of <code><i>elt1</i></code> or <code><i>elt2</i></code> (all
+              <td>An alternative path of <code><i>elt1</i></code> or <code><i>elt2</i></code> (all
                 possibilities are tried).</td>
             </tr>
             <tr>
@@ -2937,7 +2936,7 @@ SELECT *
             </tbody>
           </table>
         </div>
-        <p>The equivalence to graphs patterns is particularly significant when query also involves an
+        <p>The equivalence to graph patterns is particularly significant when a query also involves an
           aggregation operation. The total cost of the order can be found with</p>
         <pre class="query nohighlight">
 PREFIX :   &lt;http://example/&gt;
@@ -2977,7 +2976,7 @@ SELECT ?x ?type
     ?x rdf:type/rdfs:subClassOf* ?type
 }</pre>
         <p>Similarly, finding all the people <code>:x</code> connects to via the
-          <code>foaf:knows</code> relationship,</p>
+          <code>foaf:knows</code> relationship:</p>
         <pre class="query nohighlight">
 PREFIX foaf: &lt;http://xmlns.com/foaf/0.1/&gt;
 PREFIX :     &lt;http://example/&gt;
@@ -3076,7 +3075,7 @@ SELECT  ?title ?price
       <section id="inline-data">
         <h3>VALUES: Providing inline data</h3>
         <p>Data can be directly written in a graph pattern or added to a query using
-          <code>VALUES</code>. <code>VALUES</code> provides inline data as a 
+          <code>VALUES</code>. <code>VALUES</code> provides inline data as a
           <a href="#defn_sparqlSolutionSequence">solution sequence</a> which are combined with the results of
           query evaluation by a <a href="#defn_algJoin">join</a> operation. It can be used by an
           application to provide specific requirements on query results and also by SPARQL query engine
@@ -3294,7 +3293,7 @@ HAVING (SUM(?lprice) &gt; 10)
           <code>ORDER BY</code> but the <code>GROUP BY</code> term is not used, then this is taken to
           be a single implicit group, to which all solutions belong.</p>
         <p>Within <code>GROUP BY</code> clauses the binding keyword, <code>AS</code>, may be used,
-          such as <code>GROUP BY (?x + ?y AS ?z)</code>. This is equivalent to 
+          such as <code>GROUP BY (?x + ?y AS ?z)</code>. This is equivalent to
           <code>{ ... BIND (?x + ?y AS ?z) } GROUP BY ?z</code>.</p>
         <p>For example, given a solution sequence <code>S</code>, <code>( {?x→2, ?y→3}, {?x→2, ?y→5}, {?x→6, ?y→7} )</code>, we
           might wish to group the solutions according to the value of <code>?x</code>, and calculate the average of
@@ -3405,7 +3404,7 @@ GROUP BY ?g</pre>
             </tbody>
           </table>
         </div>
-        <p>Note that the bindings for the :y group is not included in the results as the evaluation
+        <p>Note that the bindings for the :y group are not included in the results as the evaluation
           of Avg({1, _:b2, 3, 4}), and (_:b2 + 4) / 2 is an error, removing the bindings from the
           solution.</p>
       </section>
@@ -3419,7 +3418,6 @@ GROUP BY ?g</pre>
         logically first, and their results are projected up to the outer query.</p>
       <p>Note that only variables projected out of the subquery will be visible, or
         <a href="#variableScope">in scope</a>, to the outer query.</p>
-      <h3 id="subquery-example">Example</h3>
       <p>Data:</p>
       <div class="exampleGroup">
         <pre class="data nohighlight">
@@ -3528,8 +3526,8 @@ WHERE {
       <p>An RDF Dataset may contain zero named graphs; an RDF Dataset always contains one default
         graph. A query does not need to involve matching the default graph; the query can just involve
         matching named graphs.</p>
-      <p>The graph that is used for matching a basic graph pattern is the 
-        <a href="#defn_ActiveGraph">active graph</a>. 
+      <p>The graph that is used for matching a basic graph pattern is the
+        <a href="#defn_ActiveGraph">active graph</a>.
         In the previous sections, all queries have been shown executed against a single graph, the default
         graph of an RDF dataset as the active graph. The <code>GRAPH</code> keyword is used to make the
         active graph one of all of the named graphs in the dataset for part of the query.</p>
@@ -3567,10 +3565,10 @@ GRAPH &lt;http://example.org/alice&gt; {
           graphs. The triples in the named graphs are not visible in the default graph in this
           example.</p>
         <p id="ex_2"><b>Example 2:</b></p>
-        <p>RDF data can be combined by the 
+        <p>RDF data can be combined by the
           <a data-cite="RDF12-SEMANTICS#dfn-rdf-graph-merge">RDF merge</a> [[RDF12-SEMANTICS]]
           of graphs. One possible arrangement of graphs in an RDF Dataset
-          is to have the default graph be the RDF merge of some or all of the 
+          is to have the default graph be the RDF merge of some or all of the
           information in the named graphs.</p>
         <p>
           In this next example, the named graphs contain the same triples as before. The RDF dataset
@@ -3660,8 +3658,8 @@ WHERE   { ?x foaf:name ?name }
             </div>
           </div>
           <p>If a query provides more than one <code>FROM</code> clause, providing more than one IRI
-            to indicate the default graph, then the default graph is the 
-            <a data-cite="RDF12-SEMANTICS#dfn-rdf-graph-merge">RDF merge</a> 
+            to indicate the default graph, then the default graph is the
+            <a data-cite="RDF12-SEMANTICS#dfn-rdf-graph-merge">RDF merge</a>
             of the graphs obtained from representations of the
             resources identified by the given IRIs.</p>
         </section>
@@ -3697,7 +3695,7 @@ FROM NAMED &lt;http://example.org/bob&gt;
             The <code>FROM NAMED</code> syntax suggests that the IRI identifies the corresponding
             graph, but the relationship between an IRI and a graph in an RDF dataset is indirect. The
             IRI identifies a resource, and the resource is represented by a graph (or, more precisely:
-            by a document that serializes a graph). For 
+            by a document that serializes a graph). For
             <a data-cite="?WEBARCH#intro">further details</a> see [[WEBARCH]].
           </p>
         </section>
@@ -4029,7 +4027,7 @@ WHERE {
     </section>
     <section id="solutionModifiers">
       <h2>Solution Sequences and Modifiers</h2>
-      <p>Query patterns generate an unordered collection of solutions, each 
+      <p>Query patterns generate an unordered collection of solutions, each
         <a href="#defn_sparqlSolutionMapping">solution</a> being a partial function from variables to RDF
         terms. These solutions are then treated as a sequence (a solution sequence), initially in no
         specific order; any sequence modifiers are then applied to create another sequence. Finally,
@@ -4190,7 +4188,7 @@ ORDER BY ?name DESC(?emp)
           <code>DESCRIBE</code> query has no direct effect because only <code>SELECT</code> returns a
           sequence of results. Used in combination with <code>LIMIT</code> and <code>OFFSET</code>,
           <code>ORDER BY</code> can be used to return results generated from a different slice of the
-          solution sequence. 
+          solution sequence.
         </p>
       </section>
       <section id="modProjection">
@@ -4284,7 +4282,7 @@ SELECT ?name WHERE { ?x foaf:name ?name }
           <section id="modDistinct">
             <h4>DISTINCT</h4>
             <p>The <code>DISTINCT</code> solution modifier eliminates duplicate solutions. Only one
-              solution solution that binds the same variables to the same RDF terms is returned from
+              solution that binds the same variables to the same RDF terms is returned from
               the query.</p>
             <div class="queryGroup">
               <pre class="query nohighlight">
@@ -4536,7 +4534,7 @@ WHERE
           <h4>SELECT Expressions</h4>
           <p>As well as choosing which variables from the pattern matching are included in the
             results, the SELECT clause can also introduce new variables. The rules of assignment in
-            SELECT expression are the same as for assignment in BIND. The expression combines variable
+            a SELECT expression are the same as for assignment in BIND. The expression combines variable
             bindings already in the query solution, or defined earlier in the SELECT clause, to produce
             a binding in the query solution.</p>
           <p>The scoping for <code>(expr AS v)</code> applies immediately. In <code>SELECT</code>
@@ -4671,7 +4669,7 @@ PREFIX vcard: &lt;http://www.w3.org/2001/vcard-rdf/3.0#&gt;
         </div>
         <section id="templatesWithBNodes">
           <h4>Templates with Blank Nodes</h4>
-          <p>A template can create an RDF graph containing blank nodes. 
+          <p>A template can create an RDF graph containing blank nodes.
             The blank node identifiers inside the template are scoped to the
             template for each solution, while blank nodes from query solutions
             are not scoped.
@@ -4979,7 +4977,7 @@ foaf:mbox_sha1sum  rdf:type  owl:InverseFunctionalProperty .
               </div>
             </div>
           </div>
-          <p>which includes the blank node closure for the 
+          <p>which includes the blank node closure for the
             <a data-cite="vcard-rdf#" class="inform">vCard vocabulary</a> <code>vcard:N</code>.
             Other possible mechanisms for deciding what
             information to return include Concise Bounded Descriptions [[CBD]].</p>
@@ -5002,7 +5000,7 @@ foaf:mbox_sha1sum  rdf:type  owl:InverseFunctionalProperty .
         <a href="#sparql-error">Evaluation Errors</a>.
       </p>
       <div class="exampleGroup">
-        <p><a data-cite="RDF12-CONCEPTS#dfn-literal">RDF Literals</a> have datatypes 
+        <p><a data-cite="RDF12-CONCEPTS#dfn-literal">RDF Literals</a> have datatypes
           that determine the value of the literal.</p>
         <pre class="data nohighlight">
 PREFIX a:          &lt;http://www.w3.org/2000/10/annotation-ns#&gt;
@@ -5047,7 +5045,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
         <code>op:</code>. XPath operators have no namespace; <code>op:</code> is a labeling
         convention.</p>
       <p>In SPARQL, the [[[XPATH-FUNCTIONS-31]]] [[XPATH-FUNCTIONS-31]] definitions that rely on XML and XML Schema
-        MUST use [[[XML11]]] [[XML11]] and [[[XMLSCHEMA11-2]]] [[XMLSCHEMA11-2]]</p>
+        MUST use [[[XML11]]] [[XML11]] and [[[XMLSCHEMA11-2]]] [[XMLSCHEMA11-2]].</p>
       <p class="note">
         The use of XML 1.0 vs 1.1 and XML schema 1.0 vs 1.1 is
         <a data-cite="XPATH-FUNCTIONS-31#conformance">implementation defined</a> in [[[XPATH-FUNCTIONS-31]]].
@@ -5061,7 +5059,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           <a data-cite="XPATH-31#dt-typed-value">typed value</a> arguments and return types. RDF
           <code>literals</code> passed as arguments to these functions and operators are mapped
           to XML Schema typed values with a <a data-cite="XPATH-31#dt-string-value">string value</a> of
-          the <code>lexical form</code> and an 
+          the <code>lexical form</code> and an
           <a data-cite="XMLSCHEMA11-2#dt-atomic">atomic datatype</a> corresponding to the
           <span class="type datatypeIRI">datatype IRI</span>. The returned typed values are mapped back
           to RDF <code>literals</code> the same way.</p>
@@ -5150,7 +5148,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           an [=error=].
         </p>
         <p>
-          SPARQL provides a subset of the functions and operators defined by 
+          SPARQL provides a subset of the functions and operators defined by
           <a data-cite="XPATH-FUNCTIONS-31#">XPath and XQuery Functions and Operators</a>.
           The following rules accommodate the differences in the data and execution
           models between XPath/XQuery and SPARQL:
@@ -5170,18 +5168,18 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           </li>
           <li>Apart from the <a href="#func-forms">functional forms</a>
             <a href="#func-bound">BOUND</a>, <a href="#func-coalesce">COALESCE</a>,
-            <a href="#func-if">IF</a>, <a href="#func-in">IN</a>, <a href="#func-not-in">NOT IN</a>, 
+            <a href="#func-if">IF</a>, <a href="#func-in">IN</a>, <a href="#func-not-in">NOT IN</a>,
             <a href="#func-logical-or">logical-or</a> (<code>||</code>),
             <a href="#func-logical-and">logical-and</a> (<code>&amp;&amp;</code>),
             <a href="#func-logical-not">logical-not</a> (<code>!</code>),
-            <a href="#func-filter-not-exists">NOT EXISTS</a>, 
+            <a href="#func-filter-not-exists">NOT EXISTS</a>,
             <a href="#func-filter-exists">EXISTS</a>, and
             <a href="#func-ebv">EBV</a>,
             all functions operate on RDF Terms.
             Functions produce an [=error=] if any argument is unbound.
           </li>
           <li>Any expression other than <a href="#func-logical-or">logical-or</a> (<code>||</code>)
-            or <a href="#func-logical-and">logical-and</a> (<code>&amp;&</code>) that encounters an
+            or <a href="#func-logical-and">logical-and</a> (<code>&amp;&amp;</code>) that encounters an
             error will produce that error.
           </li>
           <li>A <a href="#func-logical-or">logical-or</a> that encounters an error on only one branch
@@ -5191,7 +5189,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
             branch will return an error if the other branch is TRUE and FALSE if the other branch is
             FALSE.
           </li>
-          <li>A <a href="#func-logical-or">logical-or</a> or <a href="#func-logical-and">logical-and</a> 
+          <li>A <a href="#func-logical-or">logical-or</a> or <a href="#func-logical-and">logical-and</a>
             that encounters errors on both branches will produce <em>either</em> of the [=errors=].
           </li>
           <li>
@@ -5212,7 +5210,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
               <th>A</th>
               <th>B</th>
               <th>A || B</th>
-              <th>A &amp;& B</th>
+              <th>A &amp;&amp; B</th>
             </tr>
           </thead>
           <tbody>
@@ -5293,15 +5291,15 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
 
         <section id="sparql-error">
           <h4>Evaluation errors</h4>
-          <p>Evaluation of an expression can lead to an 
+          <p>Evaluation of an expression can lead to an
             <dfn data-lt="sparql-eval-error" data-local-lt="error">error</dfn>,
             such as when an argument to a function is a literal of the wrong datatype,
-            or an argument being the wrong kind of 
+            or an argument being the wrong kind of
             <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>.
           </p>
           <p>
-            If the evaluation of an expression raises an [=error=], then the 
-            evaluation of every function, operator, and expression that contains 
+            If the evaluation of an expression raises an [=error=], then the
+            evaluation of every function, operator, and expression that contains
             the expression with the error also raises an [=error=].
             Certain <a href="#func-forms">functional forms</a>
             handle errors as described in their definitions.
@@ -5318,9 +5316,9 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           <div id="func-ebv">
           <pre class="prototype nohighlight"><span class="return">xsd:boolean</span>  <span class="operator">EBV</span> (<span class="type">RDF term</span> <span class="name">term</span>)</pre>
           </div>
-          <ul>    
+          <ul>
             <li>
-              If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a> 
+              If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a>
               with a <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>
               of <code>xsd:boolean</code>, and it has a
               valid lexical form, the EBV function returns that argument.
@@ -5342,7 +5340,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
             </li>
             <li>
               If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a>
-              with an invalid lexical form for the 
+              with an invalid lexical form for the
               <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>,
               then raise an error.
             </li>
@@ -5350,7 +5348,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
               If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a>
               with a <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>
               which is not `xsd:boolean`,
-              a <span class="type numeric">numeric</span> datatype, 
+              a <span class="type numeric">numeric</span> datatype,
               or `xsd:string`, then raise an [=error=].
             </li>
             <li>
@@ -5399,11 +5397,11 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
               </tbody>
             </table>
           </div>
-          
-          <p>An EBV of <code>true</code> is represented as a 
+
+          <p>An EBV of <code>true</code> is represented as a
             <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a>
             with a datatype IRI of <code>xsd:boolean</code> and a lexical value of "true";
-            an EBV of false is represented as a 
+            an EBV of false is represented as a
             <a data-cite="RDF12-CONCEPTS#dfn-literal">literal</a>
             with a datatype IRI of <code>xsd:boolean</code> and a lexical value of "false".</p>
         </section>
@@ -5411,8 +5409,8 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
 
       <section id="OperatorMapping">
         <h3>Operator Mapping</h3>
-        <p>The SPARQL grammar identifies a set of operators 
-          (for instance, <code><span class="token">&amp;&amp;</span></code>, 
+        <p>The SPARQL grammar identifies a set of operators
+          (for instance, <code><span class="token">&amp;&amp;</span></code>,
           <code><span class="token">*</span></code>, <code><span class="token">isIRI</span></code>) used
           to construct constraints. The following table associates each of these grammatical
           productions with the appropriate operands and an operator function defined by either
@@ -5524,7 +5522,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
             </tr>
             <tr>
               <th>
-                <a href="#rConditionalAndExpression" title="ConditionalAndExpression">A <span class="FAOTtoken">&amp;&</span> B</a>
+                <a href="#rConditionalAndExpression" title="ConditionalAndExpression">A <span class="FAOTtoken">&amp;&amp;</span> B</a>
               </th>
               <td>
                 xsd:boolean <a href="#ebv-arg">(EBV)</a>
@@ -5919,7 +5917,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
               <td><span class="type RDFterm">RDF term</span></td>
               <td class="xpathOp">
                 <a href="#func-sameValue">sameValue</a>(A, B)
-              </td> 
+              </td>
               <td>xsd:boolean</td>
             </tr>
             <tr>
@@ -5939,7 +5937,7 @@ WHERE { ?annot  a:annotates  &lt;http://www.w3.org/TR/rdf-sparql-query/&gt; .
           argument.</a>
         </p>
         <p>
-          Operators <span class="SPARQLoperator">=</span> and <span class="SPARQLoperator">!=</span> applied to 
+          Operators <span class="SPARQLoperator">=</span> and <span class="SPARQLoperator">!=</span> applied to
           <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple terms</a>
           apply the operator to each of the components.
         </p>
@@ -6010,7 +6008,7 @@ WHERE {
               <p>One may test whether a graph pattern is <em>not</em> expressed by specifying an
               <code>OPTIONAL</code> graph pattern
               that introduces a variable and testing to see whether the variable is not
-                <span class="term">bound</span>
+                <span class="term">bound</span>.
                 This is called <em>Negation as Failure</em> in logic programming.</p>
               <div class="queryGroup">
                 <p>This query matches the people with a <code>name</code> but <em>no</em> expressed
@@ -6046,14 +6044,14 @@ WHERE {
           <section id="func-if">
             <h5>IF</h5>
             <pre class="prototype nohighlight"><span class="return">rdfTerm</span>  <span class="operator">IF</span> (<span class="expression">expression1</span>, <span class="expression">expression2</span>, <span class="expression">expression3</span>)</pre>
-            <p>The <code>IF</code> function form evaluates the first argument, interprets it as a
+            <p>The <code>IF</code> function form evaluates the first argument, interprets it as an
               <a href="#ebv">effective boolean value</a>, then returns the value of
               <code>expression2</code> if the EBV is true, otherwise it returns the value of
               <code>expression3</code>. Only one of <code>expression2</code> and
               <code>expression3</code> is evaluated. If evaluating the first argument raises an [=error=],
               then an [=error=] is raised for the evaluation of the <code>IF</code> expression.</p>
             <p>
-              Examples: Suppose that `?x` is bound to `2`, `?z` is bound to `0`, 
+              Examples: Suppose that `?x` is bound to `2`, `?z` is bound to `0`,
               and that `?y` is not bound, in some query solution:
             </p>
             <div class="result">
@@ -6182,12 +6180,12 @@ class="expression">expression, ....</span>)
             <pre class="prototype nohighlight">
               <span class="return">xsd:boolean</span> <span class="operator" style="text-transform: none;">logical-or</span> (<span class="type">xsd:boolean</span> <span class="name">left</span>, <span class="type">xsd:boolean</span> <span class="name">right</span>)
             </pre>
-            <p>This function cannot be used directly in expressions. 
+            <p>This function cannot be used directly in expressions.
               The purpose of this function is to define the semantics of the "<code>||</code>" operator.</p>
-            <p>The function returns a logical <code>OR</code> of <code>left</code> and <code>right</code>. 
-              Note that <span class="SPARQLoperator">logical-or</span> operates on the 
+            <p>The function returns a logical <code>OR</code> of <code>left</code> and <code>right</code>.
+              Note that <span class="SPARQLoperator">logical-or</span> operates on the
               <a href="#ebv">effective boolean value</a> of each of its arguments.</p>
-            <p>Note: see section <a href="#expression-evaluation" class="sectionRef"></a>, for the
+            <p>Note: see section <a href="#expression-evaluation" class="sectionRef"></a> for the
               <code>||</code> operator's treatment of errors.</p>
           </section>
           <section id="func-logical-and">
@@ -6195,12 +6193,12 @@ class="expression">expression, ....</span>)
             <pre class="prototype nohighlight">
               <span class="return">xsd:boolean</span> <span class="operator" style="text-transform: none;">logical-and</span> (<span class="type">xsd:boolean</span> <span class="name">left</span>, <span class="type">xsd:boolean</span> <span class="name">right</span>)
             </pre>
-            <p>This function cannot be used directly in expressions. 
+            <p>This function cannot be used directly in expressions.
               The purpose of this function is to define the semantics of the "<code>&amp;&amp;</code>" operator.</p>
             <p>The function returns a logical <code>AND</code> of <code>left</code> and <code>right</code>.
-              Note that <span class="SPARQLoperator">logical-and</span> operates on the 
+              Note that <span class="SPARQLoperator">logical-and</span> operates on the
               <a href="#ebv">effective boolean value</a> of each of its arguments.</p>
-            <p>Note: see section <a href="#expression-evaluation" class="sectionRef"></a>, for the
+            <p>Note: see section <a href="#expression-evaluation" class="sectionRef"></a> for the
               <code>&amp;&amp;</code> operator's treatment of errors.</p>
           </section>
           <section id="func-logical-not">
@@ -6211,7 +6209,7 @@ class="expression">expression, ....</span>)
             <p>This function cannot be used directly in expressions.  The purpose of this
               function is to define the semantics of the "<code>!</code>" operator.</p>
             <p>The function returns a logical <code>NOT</code> of <code>arg</code>.
-              Note that <span class="SPARQLoperator">logical-not</span> operates on the 
+              Note that <span class="SPARQLoperator">logical-not</span> operates on the
               <a href="#ebv">effective boolean value</a> of its argument.
             </p>
           </section>
@@ -6238,11 +6236,11 @@ class="expression">expression, ....</span>)
             </p>
             <p>
               If <code>IN</code> is used with an expression to produce the
-              <code>rdfTerm</code>, then that expression is evaluated only once, 
+              <code>rdfTerm</code>, then that expression is evaluated only once,
               before evaluating the <code>IN</code> expression.
             </p>
             <p>
-              The <code>IN</code> operator is equivalent to the 
+              The <code>IN</code> operator is equivalent to the
               SPARQL expression:
             </p>
             <pre>(rdfTerm = value of expression1) || (rdfTerm = value of expression2) || ...</pre>
@@ -6285,7 +6283,7 @@ class="expression">expression, ....</span>)
 </pre>
             <p>
               The <code>NOT IN</code> operator tests whether the RDF term on
-              the left-hand side is not found in the values of list of the
+              the left-hand side is not found in the list of values of the
               expressions on the right-hand side. The test is done with the "!="
               operator, which tests that two values are not the same value, as
               determined by the
@@ -6297,7 +6295,7 @@ class="expression">expression, ....</span>)
             </p>
             <p>
               If <code>NOT IN</code> is used with an expression to produce the
-              <code>rdfTerm</code>, then that expression is evaluated only once, 
+              <code>rdfTerm</code>, then that expression is evaluated only once,
               before evaluating the <code>NOT IN</code> expression.
             </p>
             <p>Errors in comparisons cause the <code>NOT IN</code> expression to raise an error if
@@ -6305,7 +6303,7 @@ class="expression">expression, ....</span>)
               terms.</p>
             <p>
               The <code>NOT IN</code> operator is equivalent to the
-              SPARQL expression: 
+              SPARQL expression:
             </p>
             <pre>(rdfTerm != value of expression1) &amp;&amp; (rdfTerm != value of expression2) &amp;&amp; ...</pre>
             <p><code>NOT IN (...)</code> is equivalent to <code>!(IN (...))</code>.</p>
@@ -6357,25 +6355,25 @@ class="expression">expression, ....</span>)
               if one of the following is true:
             </p>
             <ul>
-              <li><code>term1</code> and <code>term2</code> are 
+              <li><code>term1</code> and <code>term2</code> are
                 <a data-cite="RDF12-CONCEPTS#dfn-iri">IRIs</a> that are the
                 <a data-cite="RDF12-CONCEPTS#dfn-iri-equality">same as IRIs</a>.
               </li>
-              <li><code>term1</code> and <code>term2</code> are 
-                <a data-cite="RDF12-CONCEPTS#dfn-literal">literals</a> that are 
+              <li><code>term1</code> and <code>term2</code> are
+                <a data-cite="RDF12-CONCEPTS#dfn-literal">literals</a> that are
                 <a data-cite="RDF12-CONCEPTS#dfn-literal-term-equality">equal as literal terms</a>.
               </li>
-              <li><code>term1</code> and <code>term2</code> are 
-                <a data-cite="RDF12-CONCEPTS#dfn-blank-node">blank nodes</a> that are 
+              <li><code>term1</code> and <code>term2</code> are
+                <a data-cite="RDF12-CONCEPTS#dfn-blank-node">blank nodes</a> that are
                 <a data-cite="RDF12-CONCEPTS#dfn-blank-node-equality">equal as blank nodes</a>.
               </li>
-              <li><code>term1</code> and <code>term2</code> are 
-                <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple terms</a> that are 
-                <a data-cite="RDF12-CONCEPTS#dfn-triple-equality">equal as triples</a>; 
+              <li><code>term1</code> and <code>term2</code> are
+                <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple terms</a> that are
+                <a data-cite="RDF12-CONCEPTS#dfn-triple-equality">equal as triples</a>;
                 that is, the
                 <a data-cite="RDF12-CONCEPTS#dfn-subject">subject</a>,
                 <a data-cite="RDF12-CONCEPTS#dfn-predicate">predicate</a>, and
-                <a data-cite="RDF12-CONCEPTS#dfn-object">object</a> 
+                <a data-cite="RDF12-CONCEPTS#dfn-object">object</a>
                 components are pair-wise the same term.
               </li>
             </ul>
@@ -6459,7 +6457,7 @@ class="expression">expression, ....</span>)
                 then return FALSE.
               </li>
               <li>
-                If <code>term1</code> and <code>term2</code> are both 
+                If <code>term1</code> and <code>term2</code> are both
                 <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple terms</a>,
                 apply the function `sameValue` pair-wise to each of the components.
                 Return TRUE if each component pair returns TRUE;
@@ -6474,20 +6472,20 @@ class="expression">expression, ....</span>)
                 then produce an [=error=].
               </li>
               <li>
-                `"NaN"^^xsd:double` and `"NaN"^^xsd:float` are considered to 
+                `"NaN"^^xsd:double` and `"NaN"^^xsd:float` are considered to
                 represent the same value.
                 If <code>term1</code> and <code>term2</code> are
-                both "NaN" for either xsd:double or xsd:float, then 
+                both "NaN" for either xsd:double or xsd:float, then
                 return TRUE.
               </li>
               <li>
-                If <code>term1</code> and <code>term2</code> are both 
+                If <code>term1</code> and <code>term2</code> are both
                 <a data-cite="RDF12-CONCEPTS#dfn-literal">literals</a>
                 and the SPARQL processor can determine that their values are equal,
                 then return TRUE.
               </li>
               <li>
-                If <code>term1</code> and <code>term2</code> are both 
+                If <code>term1</code> and <code>term2</code> are both
                 <a data-cite="RDF12-CONCEPTS#dfn-literal">literals</a>
                 and the SPARQL processor can determine that their values
                 are not equal, then return FALSE.
@@ -6497,13 +6495,13 @@ class="expression">expression, ....</span>)
               </li>
             </ol>
             <p id="sameValue-note" class="note">
-              If the two arguments are literals, the function `sameValue` 
+              If the two arguments are literals, the function `sameValue`
               returns `true` or `false` in cases where the SPARQL processor
-              can determine that the values of these literals are equal or are not equal. 
+              can determine that the values of these literals are equal or are not equal.
               If the SPARQL processor cannot be sure, it returns `error`.
             </p>
             <p id="sameValue-ill-typed" class="note">
-              A literal is 
+              A literal is
               <a data-cite="RDF12-CONCEPTS#dfn-ill-typed">ill-typed</a>
               if its datatype is handled by the SPARQL processor and
               its lexical form is not in the
@@ -6511,7 +6509,7 @@ class="expression">expression, ....</span>)
               of the datatype.
             </p>
             <p id="sameValue-zeros" class="note">
-              For xsd:double and xsd:float, `+0`, `-0` and `0` are same value.
+              For xsd:double and xsd:float, `+0`, `-0` and `0` are the same value.
             </p>
             <div id="sameValue-NaN" class="note">
               <p>
@@ -6527,9 +6525,9 @@ class="expression">expression, ....</span>)
 
               </p>
               <p>
-                `sameValue` treats the values of `"NaN"^^xsd:double` and `"NaN"^^xsd:float` 
+                `sameValue` treats the values of `"NaN"^^xsd:double` and `"NaN"^^xsd:float`
                 as being the same value.
-                `sameValue("NaN"^^xsd:double, "NaN"^^xsd:float)` and 
+                `sameValue("NaN"^^xsd:double, "NaN"^^xsd:float)` and
                 `sameValue("NaN"^^xsd:float, "NaN"^^xsd:double)` are both `true`.
               </p>
             </div>
@@ -6578,10 +6576,10 @@ class="expression">expression, ....</span>)
 <span class="return">xsd:boolean</span>  <span class="operator">isIRI</span> (<span class="type">RDF term</span> <span class="name">term</span>)
 <span class="return">xsd:boolean</span>  <span class="operator">isURI</span> (<span class="type">RDF term</span> <span class="name">term</span>)
             </pre>
-            <p>Returns <code>true</code> if <code>term</code> is an 
-              <span class="type IRI">IRI</span>. 
-              Returns <code>false</code> otherwise. 
-              <span class="operator">isURI</span> is an alternate spelling for the 
+            <p>Returns <code>true</code> if <code>term</code> is an
+              <span class="type IRI">IRI</span>.
+              Returns <code>false</code> otherwise.
+              <span class="operator">isURI</span> is an alternate spelling for the
               <span class="operator">isIRI</span> operator.
             </p>
             <div class="exampleGroup">
@@ -6817,10 +6815,10 @@ WHERE {
             </pre>
             <p>
               Returns the <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
-              of `ltrl`, if it has one. 
-              It returns an empty string if `ltrl` has no 
+              of `ltrl`, if it has one.
+              It returns an empty string if `ltrl` has no
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>.
-              Note that the RDF data model does not include literals with an empty 
+              Note that the RDF data model does not include literals with an empty
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>.
             </p>
             <div class="exampleGroup">
@@ -6903,10 +6901,10 @@ WHERE {
             </pre>
             <p>
               Returns the <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>
-              of `ltrl`, if it has one. 
+              of `ltrl`, if it has one.
               It returns an empty string if `ltrl` has no
               <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>.
-              Note that the RDF data model does not include literals with an empty 
+              Note that the RDF data model does not include literals with an empty
               <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>.
             </p>
             <div class="result">
@@ -6948,7 +6946,7 @@ WHERE {
             <pre class="prototype nohighlight"> <span class="return">xsd:boolean</span>  <span class="operator">hasLANG</span> (<span class="type">RDF term</span> <span class="name">term</span>)
             </pre>
             <p>
-              Returns `true` if the RDF term argument is a literal with a 
+              Returns `true` if the RDF term argument is a literal with a
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>.
               Otherwise, the function returns `false`.
             </p>
@@ -6995,7 +6993,7 @@ WHERE {
             <pre class="prototype nohighlight"> <span class="return">xsd:boolean</span>  <span class="operator">hasLANGDIR</span> (<span class="type">RDF term</span> <span class="name">term</span>)
             </pre>
             <p>
-              Returns `true` if the RDF term argument is a literal with a 
+              Returns `true` if the RDF term argument is a literal with a
               <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>.
               Otherwise, the function returns `false`.
             </p>
@@ -7055,7 +7053,7 @@ WHERE {
               <p>
                  The <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>
                 of a literal with a
-                <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a> 
+                <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
                 and a
                 <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>
                 is <code>rdf:dirLangString</code>.
@@ -7156,7 +7154,7 @@ WHERE {
             <pre class="prototype nohighlight"><span class="return">literal</span>  <span class="operator">STRDT</span>(<span class="type">xsd:string</span> lexicalForm, <span class="type">IRI</span> datatypeIRI)</pre>
             <p>The <code>STRDT</code> function constructs a literal with
               <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>
-              and 
+              and
               <a data-cite="RDF12-CONCEPTS#dfn-datatype-iri">datatype IRI</a>
               as specified by the arguments.
             </p>
@@ -7195,7 +7193,7 @@ WHERE {
               <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>
               and
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>,
-              as specified by the arguments, 
+              as specified by the arguments,
               and a datatype IRI of `rdf:langString`.
             </p>
             <p>
@@ -7232,10 +7230,10 @@ WHERE {
             <h5>STRLANGDIR</h5>
             <pre class="prototype nohighlight"><span class="return">literal</span>  <span class="operator">STRLANGDIR</span>(<span class="type">xsd:string</span> lexicalForm, <span class="type">xsd:string</span> langTag, <span class="type">xsd:string</span> baseDirection)</pre>
             <p>
-              The <code>STRLANGDIR</code> function constructs a literal with 
-               <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>, 
+              The <code>STRLANGDIR</code> function constructs a literal with
+               <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>,
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a> and
-              <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>, 
+              <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>,
               as specified by the arguments, and a  datatype IRI of `rdf:dirLangString`.
             </p>
             <p>
@@ -7250,7 +7248,7 @@ WHERE {
                     <th>Expression</th>
                     <th>Result</th>
                   </tr>
-                </thead> 
+                </thead>
                 <tbody>
                 <tr>
                   <td><code>STRLANGDIR("abc", "en", "ltr")</code></td>
@@ -7290,7 +7288,7 @@ WHERE {
             <pre class="prototype nohighlight"><span class="return">iri</span>  <span class="operator">UUID</span>()</pre>
             <p>Returns a fresh IRI from the [[[RFC4122]]]. Each call of <code>UUID()</code> returns a
               different UUID. It must not be the "nil" UUID (all zeroes). The variant and version of
-              the UUID is implementation dependent.</p>
+              the UUID are implementation dependent.</p>
             <div class="result">
               <table>
                 <tbody>
@@ -7305,7 +7303,7 @@ WHERE {
           <section id="func-struuid">
             <h5>STRUUID</h5>
             <pre class="prototype nohighlight"><span class="return">xsd:string</span>  <span class="operator">STRUUID</span>()</pre>
-            <p>Returns a string that is the scheme-specific part of UUID. That is, as a literal with datatype <code>xsd:string</code>,
+            <p>Returns a string that is the scheme-specific part of the UUID. That is, as a literal with datatype <code>xsd:string</code>,
               the result of generating a UUID, converting to a literal with datatype <code>xsd:string</code> and removing the
               initial <code>urn:uuid:</code>.</p>
             <div class="result">
@@ -7324,26 +7322,26 @@ WHERE {
         <section id="func-string">
           <h4>Functions on Strings</h4>
           <p>Certain functions (e.g., <a href="#func-regex">REGEX</a>, <a href="#func-strlen">STRLEN</a>, <a href="#func-contains">CONTAINS</a>)
-            take a string literal as an argument. 
+            take a string literal as an argument.
             A <dfn>string literal</dfn> is one of the following:
           </p>
           <ul>
             <li>a literal with datatype <code>xsd:string</code></li>
             <li>a literal with datatype <code>rdf:langString</code> and
               with <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a></li>
-            <li>a literal with datatype <code>rdf:dirLangString</code> and 
+            <li>a literal with datatype <code>rdf:dirLangString</code> and
               with both a <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
               and a <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a></li>
           </ul>
           <p>Use of any other RDF term will cause a call to the function to raise an error.</p>
           <p class="note">
-            <code>"abc"</code> is a                 
+            <code>"abc"</code> is a
             <a data-cite="RDF12-CONCEPTS#dfn-simple-literal">simple literal</a>
             syntactic shorthand for <code>"abc"^^xsd:string</code>.
           </p>
           <span id="string-literal-return-type"></span>
           <p>
-            The functions <a href="#func-substr">SUBSTR</a>, 
+            The functions <a href="#func-substr">SUBSTR</a>,
             <a href="#func-strbefore">STRBEFORE</a>,
             <a href="#func-strafter">STRAFTER</a>,
             and <a href="#func-replace">REPLACE</a> return a <a>string literal</a> of the same
@@ -7355,12 +7353,12 @@ WHERE {
           </p>
           <span id="func-arg-compatibility"></span>
           <p>
-            The functions <a href="#func-strstarts">STRSTARTS</a>, 
+            The functions <a href="#func-strstarts">STRSTARTS</a>,
             <a href="#func-strends">STRENDS</a>,
-            <a href="#func-contains">CONTAINS</a>, 
+            <a href="#func-contains">CONTAINS</a>,
             <a href="#func-strbefore">STRBEFORE</a>,
             and <a href="#func-strafter">STRAFTER</a>
-            take two arguments. These arguments must be <a>argument compatible</a>; 
+            take two arguments. These arguments must be <a>argument compatible</a>;
             otherwise, invocation of the function raises an error.
           </p>
           <p>
@@ -7376,12 +7374,12 @@ WHERE {
             </li>
             <li>
               The arguments are literals with datatype <code>rdf:dirLangString</code>
-              and have the same 
+              and have the same
               <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
               and the same <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>
             </li>
             <li>
-              The first argument is a literal with datatype <code>rdf:langString</code> 
+              The first argument is a literal with datatype <code>rdf:langString</code>
               and the second argument is a literal with datatype <code>xsd:string</code>
             </li>
             <li>
@@ -7456,7 +7454,7 @@ WHERE {
             the larger value space covering all <a data-cite="I18N-GLOSSARY#dfn-scalar-value" class="lint-ignore">Unicode scalar values</a>,
             instead of just those corresponding to <a data-cite="XML11#charsets">XML Characters</a>.
           </p>
-          
+
           <section id="func-strlen">
             <h5>STRLEN</h5>
             <pre class="prototype nohighlight"><span class="return">xsd:integer</span>  <span class="operator">STRLEN</span>(<span class="type">string literal</span> str)</pre>
@@ -7498,12 +7496,12 @@ WHERE {
 <span class="return">string literal</span>  <span class="operator">SUBSTR</span>(<span class="type">string literal</span> source, <span class="type">xsd:integer</span> startingLoc)
 <span class="return">string literal</span>  <span class="operator">SUBSTR</span>(<span class="type">string literal</span> source, <span class="type">xsd:integer</span> startingLoc, <span class="type">xsd:integer</span> length)
             </pre>
-            <p>The <code>substr</code> function corresponds to the XPath 
+            <p>The <code>substr</code> function corresponds to the XPath
               <a data-cite="XPATH-FUNCTIONS-31#func-substring">fn:substring</a> function and returns a literal of the
               same kind (literal with datatype <code>xsd:string</code>, literal with the same language tag,
               literal with the same language tag and base direction)
-              as the <code>source</code> input parameter but with a 
-              <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a> 
+              as the <code>source</code> input parameter but with a
+              <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>
               derived from the substring of the lexical form of the source.
             </p>
             <p>The arguments <code>startingLoc</code> and <code>length</code> may be derived types of
@@ -7548,7 +7546,7 @@ WHERE {
           <section id="func-ucase">
             <h5>UCASE</h5>
             <pre class="prototype nohighlight"><span class="return">string literal</span>  <span class="operator">UCASE</span>(<span class="type">string literal</span> str)</pre>
-            <p>The <code>UCASE</code> function corresponds to the XPath 
+            <p>The <code>UCASE</code> function corresponds to the XPath
               <a data-cite="XPATH-FUNCTIONS-31#func-upper-case">fn:upper-case</a>
               function. It returns a <a>string literal</a>
               whose lexical form is the upper case of the lexical form of the argument.
@@ -7583,7 +7581,7 @@ WHERE {
           <section id="func-lcase">
             <h5>LCASE</h5>
             <pre class="prototype nohighlight"><span class="return">string literal</span>  <span class="operator">LCASE</span>(<span class="type">string literal</span> str)</pre>
-            <p>The <code>LCASE</code> function corresponds to the XPath 
+            <p>The <code>LCASE</code> function corresponds to the XPath
               <a data-cite="XPATH-FUNCTIONS-31#func-lower-case">fn:lower-case</a> function.
               It returns a string literal whose lexical form is the lower case of the lexical form of the argument.
             </p>
@@ -7733,7 +7731,7 @@ WHERE {
           <section id="func-contains">
             <h5>CONTAINS</h5>
             <pre class="prototype nohighlight"><span class="return">xsd:boolean</span>  <span class="operator">CONTAINS</span>(<span class="type">string literal</span> arg1, <span class="type">string literal</span> arg2)</pre>
-            <p>The <code>CONTAINS</code> function corresponds to the XPath <a data-cite="XPATH-FUNCTIONS-31#func-contains">fn:contains</a>.
+            <p>The <code>CONTAINS</code> function corresponds to the XPath <a data-cite="XPATH-FUNCTIONS-31#func-contains">fn:contains</a> function.
               It returns an `xsd:boolean` value indicating whether <code>arg1</code> contains <code>arg2</code> as a substring.
               The arguments must be <a>argument compatible</a>;
               otherwise, an error is raised.
@@ -7924,14 +7922,14 @@ WHERE {
             <p>
               If two or more arguments are given, the function returns a
               <a>string literal</a> such that the
-              <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a> 
+              <a data-cite="RDF12-CONCEPTS#dfn-lexical-form">lexical form</a>
               of the resulting [=string literal=] is obtained by concatenating the
               lexical forms of the arguments of the function using the
               <a data-cite="XPATH-FUNCTIONS-31#func-concat">fn:concat</a> function.
             </p>
             <ul>
               <li>
-                If all input literals are literals with the same 
+                If all input literals are literals with the same
                 <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
                 and the same
                 <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>,
@@ -7939,9 +7937,9 @@ WHERE {
                 `rdf:dirLangString` with the common language tag and base direction.
               </li>
               <li>
-                If all input literals are literals with the same 
+                If all input literals are literals with the same
                 <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>
-                and none of the arguments have a 
+                and none of the arguments have a
                 <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>,
                 then the returned [=string literal=] is a literal with datatype
                 `rdf:langString` with the common language tag.
@@ -8000,18 +7998,18 @@ WHERE {
 
             <p>Returns `true` if the argument <code>language-tag</code>
               (a <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a>)
-               matches the argument <code>language-range</code> 
+               matches the argument <code>language-range</code>
               (a <a data-cite="RFC4647#section-2.1">basic language range</a>
               per [[RFC4647]] section 2.1 [[[RFC4647]]])
               according to the basic filtering scheme defined in
               [[RFC4647]] section 3.3.1. Otherwise, the function returns `false`.
             </p>
-              
+
             <p>If <code>language-tag</code>, <code>language-range</code>, or both are empty
               (and thus not a valid language tag or language range, respectively),
               the function returns `false`.
             </p>
-              
+
             <p>A <code>language-range</code> of "*" matches any non-empty <code>language-tag</code> string.</p>
             <div class="exampleGroup">
               <pre class="data nohighlight">
@@ -8196,7 +8194,7 @@ WHERE {
             <pre class="prototype nohighlight"> <span class="return">numeric</span>  <span class="operator">ABS</span> (<span class="type"><span class="type numeric">numeric</span></span> <span class="name">term</span>)</pre>
             <p>Returns the absolute value of <code>arg</code>. An error is raised if <code>arg</code>
               is not a numeric value.</p>
-            <p>This function is the same as 
+            <p>This function is the same as
               <a data-cite="XPATH-FUNCTIONS-31#func-abs">fn:abs</a>
               for terms with a datatype from <a data-cite="XPATH-DATAMODEL-31#">XDM</a>.</p>
             <div class="result">
@@ -8246,7 +8244,7 @@ WHERE {
             <p>Returns the smallest (closest to negative infinity) number with no fractional part
               that is not less than the value of <code>arg</code>. An error is raised if
               <code>arg</code> is not a numeric value.</p>
-            <p>This function is the same as 
+            <p>This function is the same as
               <a data-cite="XPATH-FUNCTIONS-31#func-ceiling">fn:ceiling</a>
               for terms with a datatype from <a data-cite="XPATH-DATAMODEL-31#">XDM</a>.</p>
             <div class="result">
@@ -8428,7 +8426,7 @@ WHERE {
             <pre class="prototype nohighlight"> <span class="return">xsd:dayTimeDuration</span>  <span class="operator">TIMEZONE</span> (<span class="type"><span class="type">xsd:dateTime</span></span> <span class="parm">arg</span>)</pre>
             <p>Returns the timezone part of <code>arg</code> as an xsd:dayTimeDuration.
               Raises an error if there is no timezone.</p>
-            <p>This function corresponds to 
+            <p>This function corresponds to
               <a data-cite="XPATH-FUNCTIONS-31#func-timezone-from-dateTime">fn:timezone-from-dateTime</a>
               except for the treatment of literals with no timezone.</p>
             <div class="result">
@@ -8488,8 +8486,8 @@ class="name">obj</span>)
                   <span class="operator">&lt;&lt;(</span> subj pred obj <span class="operator">)&gt;&gt;</span>
             </pre>
             <p>
-              If the 3-tuple (<code style="color:black">subj</code>, 
-              <code style="color:black">pred</code>, 
+              If the 3-tuple (<code style="color:black">subj</code>,
+              <code style="color:black">pred</code>,
               <code style="color:black">obj</code>)
               is an <a data-cite="RDF12-CONCEPTS#dfn-rdf-triple">RDF triple</a>
               (that is, <code style="color:black">subj</code> is an
@@ -8506,7 +8504,7 @@ class="name">obj</span>)
               Otherwise, the function raises an error.
             </p>
             <p>
-              As a shorthand notation, the <code>TRIPLE</code> function 
+              As a shorthand notation, the <code>TRIPLE</code> function
               can also be written in the form of a
               <a href="#rExprTripleTerm">triple term expression</a>
               using <code>&lt;&lt;(</code> and <code>)&gt;&gt;</code>.  There are
@@ -8515,7 +8513,7 @@ class="name">obj</span>)
             <ul>
               <li>each of the three elements of the triple term expression can only be
                 a <a href="#defn_QueryVariable">variable</a>
-                or a directly written [=RDF term=], not an arbitrary expression.
+                or a directly written <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>, not an arbitrary expression.
               </li>
               <li>
                 the syntax of the subject and predicate positions is limited to an
@@ -8557,26 +8555,26 @@ class="name">obj</span>)
             <pre class="prototype nohighlight"><span class="return">RDF term</span>  <span class="operator">SUBJECT</span> (<span class="type RDFterm">triple term</span> <span class="name">triple-term</span>)</pre>
             <p>
               If the argument is a
-              <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>, 
-              the function returns the 
+              <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
+              the function returns the
               <a data-cite="RDF12-CONCEPTS#dfn-subject">subject</a>
-              of the triple term. 
-              If the argument is not a 
+              of the triple term.
+              If the argument is not a
               <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
               an error is raised.
             </p>
           </section>
-          
+
           <section id="func-predicate">
             <h5>PREDICATE</h5>
             <pre class="prototype nohighlight"><span class="return">RDF term</span>  <span class="operator">PREDICATE</span> (<span class="type RDFterm">triple term</span> <span class="name">triple-term</span>)</pre>
             <p>
               If the argument is a
               <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
-              the function returns the 
+              the function returns the
               <a data-cite="RDF12-CONCEPTS#dfn-predicate">predicate</a>
               of the triple term.
-              If the argument is not a 
+              If the argument is not a
               <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
               an error is raised.
             </p>
@@ -8588,10 +8586,10 @@ class="name">obj</span>)
             <p>
               If the argument is a
               <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
-              the function returns the 
+              the function returns the
               <a data-cite="RDF12-CONCEPTS#dfn-object">object</a>
               of the triple term.
-              If the argument is not a 
+              If the argument is not a
               <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
               an error is raised.
             </p>
@@ -8601,10 +8599,10 @@ class="name">obj</span>)
             <h5>isTRIPLE</h5>
             <pre class="prototype nohighlight"><span class="return">xsd:boolean</span>  <span class="operator">isTRIPLE</span> (<span class="type RDFterm">RDF term</span> <span class="name">term</span>)</pre>
             <p>
-              If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>, 
+              If the argument is a <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>,
               the function returns true.
-              If the argument is any other kind of 
-              <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>, 
+              If the argument is any other kind of
+              <a data-cite="RDF12-CONCEPTS#dfn-rdf-term">RDF term</a>,
               the function returns false.
             </p>
           </section>
@@ -8697,7 +8695,7 @@ class="name">obj</span>)
         <p>
           SPARQL imports a subset of the XPath constructor functions defined in
           [[[XPATH-FUNCTIONS-31]]] [[XPATH-FUNCTIONS-31]] in
-          section 
+          section
           <a data-cite="XPATH-FUNCTIONS-31#casting-from-primitive-to-primitive"
           >19.1 Casting from primitive types to primitive types</a>.
           SPARQL constructors include all of the XPath constructors for
@@ -8716,7 +8714,7 @@ class="name">obj</span>)
             <span class="IRI literal">literal</span> with a lexical value of the codepoints
             comprising the IRI, and a datatype of <code>xsd:string</code>.</li>
         </ul>
-        <p>The table below summarizes the casting operations that are always allowed 
+        <p>The table below summarizes the casting operations that are always allowed
           (<span class="castY">Y</span>), never allowed (<span class="castN">N</span>)
           and dependent on the lexical
           value (<span class="castM">M</span>). For example, a casting operation from an
@@ -8732,7 +8730,7 @@ class="name">obj</span>)
             str = <a data-cite="XMLSCHEMA11-2#dt-string">xsd:string</a><br>
             IRI = <a data-cite="RDF12-CONCEPTS#dfn-iri">IRI</a>
         </blockquote>
-        <table title="Casting table" class="casting" 
+        <table title="Casting table" class="casting"
                style="border-spacing: 1px; border-width:1px">
           <colgroup>
             <col style="width: 13%">
@@ -8973,7 +8971,7 @@ WHERE {
             <p>
             { G, (&lt;u<sub>1</sub>&gt;, G<sub>1</sub>), (&lt;u<sub>2</sub>&gt;, G<sub>2</sub>),
               ... (&lt;u<sub>n</sub>&gt;, G<sub>n</sub>) }
-            
+
               where G and each G<sub>i</sub> are graphs, and each &lt;u<sub>i</sub>&gt; is an IRI or blank node. Each
               &lt;u<sub>i</sub>&gt; is distinct.</p>
             <p>G is called the default graph. (&lt;u<sub>i</sub>&gt;, G<sub>i</sub>) are called named
@@ -9019,7 +9017,7 @@ WHERE {
             if neither |s| nor |o| is a blank node.</p>
 
           <div class="note">
-            <p>This definition of Triple Pattern includes literal subjects. 
+            <p>This definition of Triple Pattern includes literal subjects.
               <a href="http://www.w3.org/2000/03/rdf-tracking/#rdfms-literalsubjects">
                 This has been noted by RDF-core</a>.
             </p>
@@ -9036,8 +9034,8 @@ WHERE {
           </div>
 
           <p class="note">A triple pattern that has another triple pattern
-            in its subject position will fail to match on any RDF graph 
-            because an [=RDF triple=] cannot have
+            in its subject position will fail to match on any RDF graph
+            because an <a data-cite="RDF12-CONCEPTS#dfn-rdf-triple">RDF triple</a> cannot have
             a <a data-cite="RDF12-CONCEPTS#dfn-triple-term">triple term</a>
             in its subject position.
           </p>
@@ -9155,8 +9153,8 @@ WHERE {
           </div>
           <div class="defn">
             <p><b>Definition: <span id="defn_QueryUnit">Query Level</span></b></p>
-            <p>A query level is a graph pattern, a set of group and aggregation, and a set of
-              solution modifiers.</p>
+            <p>A query level is a graph pattern, group and aggregation operations on the query
+              pattern, and a set of solution modifiers.</p>
           </div>
           <p>A query is a tree of "query levels", where each <a href="#subqueries">subquery</a> forms
             one query level in the tree.</p>
@@ -9186,7 +9184,7 @@ WHERE {
           <li>
             A sequence of <a href="#defn_sparqlSolutionMapping">solution mappings</a>
             is an algebraic query expression.
-<div class="issue" data-number="231">Do we really need both of the previous two points?</div>
+            <div class="issue" data-number="231">Do we really need both of the previous two points?</div>
             </li>
           <li id="defn_absContextSolution">
             <a href="#defn_absContextSolution" class="absOp">ContextSolution</a>
@@ -9259,10 +9257,10 @@ WHERE {
             |grp| is an algebraic query expression of the form <a href="#defn_absGroup" class="absOp">Group</a>(<var>exprlist'</var>, |A|) where
             <var>exprlist'</var> is a sequence of <a href="#expressions">expressions</a> and
             |A| is an algebraic query expression.
-<div class="issue" data-number="230">
-  <a href="#defn_absGroup" class="absOp">Group</a> and <a href="#defn_absAggregation" class="absOp">Aggregation</a>
-  should not be independent operators but, instead, should be integrated into the definition of
-  <a href="#defn_absAggregateJoin" class="absOp">AggregateJoin</a>.</div>
+            <div class="issue" data-number="230">
+              <a href="#defn_absGroup" class="absOp">Group</a> and <a href="#defn_absAggregation" class="absOp">Aggregation</a>
+              should not be independent operators but, instead, should be integrated into the definition of
+              <a href="#defn_absAggregateJoin" class="absOp">AggregateJoin</a>.</div>
             </li>
           <li id="defn_absAggregateJoin">
             <a href="#defn_absAggregateJoin" class="absOp">AggregateJoin</a>(<var>A<sub>1</sub></var>, ..., <var>A<sub>|n|</sub></var>)
@@ -9277,7 +9275,7 @@ WHERE {
             is an algebraic query expression if
             |A| is an algebraic query expression and
             |comparators| is a sequence of one or more
-            <a href="#dfn-order-comparator">order comparators</a>.
+            <a>order comparators</a>.
             </li>
           <li id="defn_absProject">
             <a href="#defn_absProject" class="absOp">Project</a>(|A|, |PV|)
@@ -9575,15 +9573,15 @@ WHERE {
             The working group notes that in SPARQL 1.0, the point at which the simplification step is
             applied leads to ambiguous transformation of queries involving a doubly nested filter and
             pattern in an optional:
-            <pre><code>OPTIONAL { { ... FILTER ( ... ?x ... ) } }.</code>.</pre>
+            <pre><code>OPTIONAL { { ... FILTER ( ... ?x ... ) } }.</code></pre>
             <p>This is illustrated by two non-normative test cases:</p>
             <ul>
               <li>
-                <a href="http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional-filter/manifest#dawg-optional-filter-005-not-simplified">
+                <a href="https://w3c.github.io/rdf-tests/sparql/sparql10/optional-filter/index.html#dawg-optional-filter-005-not-simplified">
                   Simplification applied after all transformations</a> or not at all.
               </li>
               <li>
-                <a href="http://www.w3.org/2001/sw/DataAccess/tests/data-r2/optional-filter/manifest#dawg-optional-filter-005-simplified">
+                <a href="https://w3c.github.io/rdf-tests/sparql/sparql10/optional-filter/index.html#dawg-optional-filter-005-simplified">
                   Simplification applied during transformation</a>.
               </li>
             </ul>
@@ -9651,7 +9649,7 @@ For each form FILTER(expr) in the group graph pattern
               This applies to all elements of a <a href="#defn_PropertyPathExpr">property path expression</a> recursively.</p>
             <p>The <a href="#sparqlTranslatePathPatterns">next step after this one</a> translates
               certain forms to triple patterns, and these are converted later to basic graph patterns
-              by adjacency (without intervening group pattern delimiters 
+              by adjacency (without intervening group pattern delimiters
               <code>{</code> and <code>})</code> or
               other syntax forms. Overall, SPARQL syntax property paths of just an IRI become triple
               patterns and these are aggregated into basic graph patterns.</p>
@@ -9768,14 +9766,14 @@ For each form FILTER(expr) in the group graph pattern
                 </tr>
               </tbody>
             </table>
-<div class="issue" data-number="226">
-  I assume that the translation rules in this table are meant to be applied recursively,
-  but the section doesn't say anything about that. In particular, for the
-  "|x| <a href="#defn_ppeSeq" class="ppeOp">Seq</a>(<var>ppe<sub>1</sub></var>, <var>ppe<sub>2</sub></var>) |y|"
-  case: <var>ppe<sub>1</sub></var> and <var>ppe<sub>2</sub></var> in the resulting translation
-  may still be arbitrary algebraic property path expressions and, thus,
-  the translation should be applied again for each of the two resulting property path patterns
-  (i.e., for "|x| <var>ppe<sub>1</sub></var> |var|" and for "|var| <var>ppe<sub>2</sub></var> |y|").</div>
+            <div class="issue" data-number="226">
+              I assume that the translation rules in this table are meant to be applied recursively,
+              but the section doesn't say anything about that. In particular, for the
+              "|x| <a href="#defn_ppeSeq" class="ppeOp">Seq</a>(<var>ppe<sub>1</sub></var>, <var>ppe<sub>2</sub></var>) |y|"
+              case: <var>ppe<sub>1</sub></var> and <var>ppe<sub>2</sub></var> in the resulting translation
+              may still be arbitrary algebraic property path expressions and, thus,
+              the translation should be applied again for each of the two resulting property path patterns
+              (i.e., for "|x| <var>ppe<sub>1</sub></var> |var|" and for "|var| <var>ppe<sub>2</sub></var> |y|").</div>
             <p>Examples of the whole path translation process (<code>?_V</code> is a fresh
               variable):</p>
             <div class="algExample">
@@ -9898,7 +9896,7 @@ The result is <var>G</var>.
           </section>
           <section id="sparqlAddFilters">
             <h5>Filters of Group</h5>
-            <p>After the group has been translated, the filter expressions are added so they wil
+            <p>After the group has been translated, the filter expressions are added so they will
               apply to the whole of the rest of the group:</p>
             <pre class="code nohighlight">
 If <var>FS</var> is not empty
@@ -9945,10 +9943,10 @@ Replace <a href="#defn_absJoin" class="absOp">Join</a>(<var>A</var>, <var>Z</var
               BGP( ?s :p1 ?v1 . ?s :p2 ?v2 )
             </div>
           </div>
-<div class="issue" data-number="246">
-  The example above does not include the version of the resulting expression
-  before the simplification step. The same is true for several other examples
-  below. The examples should be consistent in this regard.</div>
+          <div class="issue" data-number="246">
+            The example above does not include the version of the resulting expression
+            before the simplification step. The same is true for several other examples
+            below. The examples should be consistent in this regard.</div>
           <p>Example: group consisting of a union of two basic graph patterns:</p>
           <div class="algExample">
             <div class="algExample1">
@@ -10066,13 +10064,13 @@ Replace <a href="#defn_absJoin" class="absOp">Join</a>(<var>A</var>, <var>Z</var
               &nbsp;&nbsp; BGP(?s :p1 ?v2) )
             </div>
           </div>
-          <p>Example: Pattern involving BIND, with a 
+          <p>Example: Pattern involving BIND, with a
             <a href="#sparqlSimplification">simplification</a> step:</p>
-<div class="issue" data-number="246">
-  The following example uses <code>{}</code> to represent the empty BGP in the
-  first version of the resulting expression (the one before the simplification
-  step), whereas the previous examples above are using |Z| instead. The
-  examples should be consistent in this regard.</div>
+            <div class="issue" data-number="246">
+              The following example uses <code>{}</code> to represent the empty BGP in the
+              first version of the resulting expression (the one before the simplification
+              step), whereas the previous examples above are using |Z| instead. The
+              examples should be consistent in this regard.</div>
           <div class="algExample">
             <div class="algExample1">
               { ?s :p ?v . {} BIND (2*?v AS ?v2) }
@@ -10153,8 +10151,8 @@ Replace <a href="#defn_absJoin" class="absOp">Join</a>(<var>A</var>, <var>Z</var
               The transformation for query levels that use any aggregates is given
               below:
             </p>
-<div class="issue" data-number="247">
-  There are a few minor issues in the following algorithm.</div>
+            <div class="issue" data-number="247">
+              There are a few minor issues in the following algorithm.</div>
 
 <pre class="code nohighlight">Let <var>A</var> := the empty sequence
 Let <var>Q</var> := the query level being evaluated
@@ -10363,8 +10361,8 @@ The set <var>PV</var> is used later for projection (see Section&nbsp;<a href="#s
       </section>
       <section id="BasicGraphPattern">
         <h3>Basic Graph Patterns</h3>
-        <p>When matching graph patterns, the possible solutions form a 
-          <a href="https://en.wikipedia.org/w/index.php?title=Multiset">multiset</a>, 
+        <p>When matching graph patterns, the possible solutions form a
+          <a href="https://en.wikipedia.org/w/index.php?title=Multiset">multiset</a>,
           also known as a <i>bag</i>. A multiset is an
           unordered collection of elements in which each element may appear more than once. It is
           described by a set of elements and a function giving the multiplicity of each of these
@@ -10373,7 +10371,7 @@ The set <var>PV</var> is used later for projection (see Section&nbsp;<a href="#s
         <p>Write <var>μ<sub>0</sub></var> for the mapping such that <var>dom</var>(<var>μ<sub>0</sub></var>) is the empty set.</p>
         <p>Write <var>Ω<sub>0</sub></var> for the multiset consisting of exactly the empty mapping
           <var>μ<sub>0</sub></var>, with multiplicity 1. This is the join identity.</p>
-        <p>Write <var>μ</var>(<var>x</var>) for the solution mapping variable <var>x</var> to RDF term <var>t</var> : { (<var>x</var>, <var>t</var>) }.</p>
+        <p>Write <var>μ</var>(<var>x</var>) for the solution mapping that maps variable <var>x</var> to RDF term <var>t</var>: { (<var>x</var>, <var>t</var>) }.</p>
         <div class="defn">
           <p><b>Definition: <span id="defn_algCompatibleMapping">Compatible Mappings</span></b></p>
           <p>Two solution mappings μ<sub>1</sub> and μ<sub>2</sub> are compatible if, for every
@@ -10500,17 +10498,17 @@ The set <var>PV</var> is used later for projection (see Section&nbsp;<a href="#s
             </tbody>
           </table>
         </div>
-<div class="ednote">
-  The table above needs to be extended with an entry for the case of |x| being a triple pattern,
-  and all the definitions in the rest of this section need to be extended for this case as well.
-  This work has been started in <a href="https://github.com/w3c/sparql-query/pull/396">PR #396</a>
-  but is currently on hold until the removal of blank nodes from the algebraic syntax is completed.
-</div>
-<div class="issue" data-number="349">
-  The signature of `ppeval` should be extended to be:
-  `ppeval`(|X|, |ppe|, |Y|, |G|),
-  where |G| is an RDF graph.
-</div>
+        <div class="ednote">
+          The table above needs to be extended with an entry for the case of |x| being a triple pattern,
+          and all the definitions in the rest of this section need to be extended for this case as well.
+          This work has been started in <a href="https://github.com/w3c/sparql-query/pull/396">PR #396</a>
+          but is currently on hold until the removal of blank nodes from the algebraic syntax is completed.
+          </div>
+          <div class="issue" data-number="349">
+            The signature of `ppeval` should be extended to be:
+            `ppeval`(|X|, |ppe|, |Y|, |G|),
+            where |G| is an RDF graph.
+            </div>
         <p>All evaluation is carried out by matching the <a href="#defn_ActiveGraph">active graph</a>
           at that point in the overall query evaluation. We omit explicitly including the active graph
           in each definition for clarity.</p>
@@ -10856,7 +10854,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
           <p><b>Definition: <span id="defn_algOrderBy">OrderBy</span><span id="defn_algOrdered"><!-- obsolete id --></span></b></p>
           <p>Let <var>Ψ</var> be a sequence of solution mappings,
             and |comparators| be a sequence of one or more
-            <a href="#dfn-order-comparator">order comparators</a>.
+            <a>order comparators</a>.
             We define:</p>
           <p><a href="#defn_algOrderBy" class="algFct">OrderBy</a>(<var>Ψ</var>,
             |comparators|) = a sequence of all solution mappings in <var>Ψ</var>
@@ -10979,7 +10977,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
           <p>Note also that the result of <a href="#defn_ListEval">ListEval</a>((unbound), <var>μ</var>)
             is the list (error), as the evaluation of an unbound expression is an
             error.</p>
-          <p><a href="#defn_algAggregation" class="algFct">Aggregation</a>, a function which calculates a scalar value as an output of the aggregate
+          <p><a href="#defn_algAggregation" class="algFct">Aggregation</a> is a function which calculates a scalar value as an output of the aggregate
             expression. It is used in the SELECT clause, the HAVING evaluation process, and in ORDER
             BY (where required). <a href="#defn_algAggregation" class="algFct">Aggregation</a> calculates aggregated values over groups of solutions,
             using set functions.</p>
@@ -11037,7 +11035,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
             <code>GROUP_CONCAT(?x ; separator="|")</code> has a <var>scalarvals</var> argument of { "separator"
             → "|" }.</p>
           <p>All aggregates may have the <code>DISTINCT</code> keyword as the first token in their
-            argument list. If this keyword is present, then first argument to |func| is Dedup(M(<var>Ψ</var>)).</p>
+            argument list. If this keyword is present, then the first argument to |func| is Dedup(M(<var>Ψ</var>)).</p>
           <p>Example</p>
           <p>Given a solution sequence <var>Ψ</var> with the following values:</p>
           <table>
@@ -11068,8 +11066,8 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
               </tr>
             </tbody>
           </table>
-          <p>And the query expression SELECT (ex:agg(?y, ?z) AS ?agg) WHERE { ?x ?y ?z } GROUP BY
-            ?x.</p>
+          <p>And the query expression <code>SELECT (ex:agg(?y, ?z) AS ?agg) WHERE { ?x ?y ?z } GROUP BY
+            ?x</code>.</p>
           <p>We produce <var>G</var> = <a href="#defn_algGroup" class="algFct">Group</a>((?x), <var>Ψ</var>) = { (1) → [<var>μ<sub>1</sub></var>, <var>μ<sub>2</sub></var>], (2) →
           [<var>μ<sub>3</sub></var>] }</p>
           <p>So <a href="#defn_algAggregation" class="algFct">Aggregation</a>((?y, ?z), ex:agg, `false`, {}, <var>G</var>) =<br>
@@ -11203,8 +11201,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
           </section>
           <section id="aggMin">
             <h5>Min</h5>
-            <p><a href="#defn_aggMin" class="aggFct">Min</a> is a SPARQL set function that returns the minimum value from a group
-              respectively.</p>
+            <p><a href="#defn_aggMin" class="aggFct">Min</a> is a SPARQL set function that returns the minimum value from a group.</p>
             <p>It makes use of the SPARQL ORDER BY ordering definition, to allow ordering over
               arbitrarily typed expressions.</p>
             <div class="defn">
@@ -11227,8 +11224,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
           </section>
           <section id="aggMax">
             <h5>Max</h5>
-            <p><a href="#defn_aggMax" class="aggFct">Max</a> is a SPARQL set function that returns the maximum value from a group
-              respectively.</p>
+            <p><a href="#defn_aggMax" class="aggFct">Max</a> is a SPARQL set function that returns the maximum value from a group.</p>
             <p>It makes use of the SPARQL ORDER BY ordering definition, to allow ordering over
               arbitrarily typed expressions.</p>
             <div class="defn">
@@ -11252,7 +11248,7 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
           <section id="aggGroupConcat">
             <h5>GroupConcat</h5>
             <p><a href="#defn_aggGroupConcat" class="aggFct">GroupConcat</a> is a set function which performs a string concatenation across the
-              values of an expression with a group. The order of the strings is not specified. The
+              values of an expression within a group. The order of the strings is not specified. The
               separator character used in the concatenation may be given with the scalar argument
               SEPARATOR.</p>
             <div class="defn">
@@ -11326,9 +11322,9 @@ ppeval(<var>x</var>:term, <a href="#defn_ppeNPS" class="ppeOp">NPS</a>(<var>S</v
               <a href="#defn_AlgebraicQueryExpression">algebraic query expressions</a></li>
             <li>|F| : an <a href="#expressions">expression</a></li>
           </ul>
-<div class="issue" data-number="225">
-  The definitions in this section do not cover the cases in which
-  |AQE| is a sequence or a multiset of solution mappings.</div>
+          <div class="issue" data-number="225">
+            The definitions in this section do not cover the cases in which
+            |AQE| is a sequence or a multiset of solution mappings.</div>
           <div class="defn">
             <p><b>Definition: <span id="defn_evalBasicGraphPattern">Evaluation of a Basic Graph Pattern</span></b></p>
             <p><a href="#defn_eval" class="evalFct">eval</a>( |D|(|G|), |BGP|, <var>μ<sub>ctx</sub></var> ) = [[|BGP|]]<sub>|G|</sub></p>
@@ -11571,7 +11567,7 @@ _:x rdf:type xsd:decimal .
         </p>
         <p class="note">
           An <a data-cite="RDF12-CONCEPTS#dfn-rdf-string">RDF string</a> is
-          a sequence of 
+          a sequence of
           <a data-cite="I18N-GLOSSARY#dfn-code-point" class="lint-ignore">Unicode code points</a>
           which are <a data-cite="I18N-GLOSSARY#dfn-scalar-value" class="lint-ignore">Unicode scalar values</a>.
           Unicode scalar values do not include the
@@ -11580,13 +11576,13 @@ _:x rdf:type xsd:decimal .
         <p>
           <span id="defn_SPARQLQueryString"></span>
           A <dfn>SPARQL query string</dfn> is a
-          <a>SPARQL string</a> that conforms to the grammar starting at 
+          <a>SPARQL string</a> that conforms to the grammar starting at
           the <a href="#rQueryUnit">QueryUnit</a> production.
         </p>
         <p>
           <span id="defn_SPARQLUpdateString"></span>
-          A <dfn>SPARQL update string</dfn> is a 
-          <a>SPARQL string</a> that conforms to the grammar starting at 
+          A <dfn>SPARQL update string</dfn> is a
+          <a>SPARQL string</a> that conforms to the grammar starting at
           the <a href="#rUpdateUnit">UpdateUnit</a> production.
         </p>
         <p>
@@ -11613,7 +11609,7 @@ _:x rdf:type xsd:decimal .
             <p>
               A <a>numeric escape sequence</a> MUST NOT produce a code point value
               in the range <span class="monoplain">U+D800</span> to <span class="monoplain">U+DFFF</span>,
-              which is the range for Unicode 
+              which is the range for Unicode
               <a data-cite="I18N-GLOSSARY#dfn-surrogate" class="lint-ignore">surrogates</a>.
             </p>
 
@@ -11629,36 +11625,36 @@ _:x rdf:type xsd:decimal .
                 </tr>
                 <tr>
                   <td>
-                    <span class="monoplain">'\u'</span> 
-                    <a href="#HEX">HEX</a> 
+                    <span class="monoplain">'\u'</span>
+                    <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
                   </td>
-                  <td>A Unicode code point in the ranges 
+                  <td>A Unicode code point in the ranges
                     <span class="monoplain">U+0000</span> to <span class="monoplain">U+D7FF</span>
                     and <span class="monoplain">U+E000</span> to <span class="monoplain">U+FFFF</span>
-                    corresponding to the value encoded by the four hexadecimal digits 
+                    corresponding to the value encoded by the four hexadecimal digits
                     interpreted from most significant to least significant digit.
                   </td>
                 </tr>
                 <tr>
                   <td>
-                    <span class="monoplain">'\U'</span> 
-                    <a href="#HEX">HEX</a> 
-                    <a href="#HEX">HEX</a>
-                    <a href="#HEX">HEX</a> 
-                    <a href="#HEX">HEX</a> 
+                    <span class="monoplain">'\U'</span>
                     <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
                     <a href="#HEX">HEX</a>
-                  </td>         
+                    <a href="#HEX">HEX</a>
+                    <a href="#HEX">HEX</a>
+                    <a href="#HEX">HEX</a>
+                    <a href="#HEX">HEX</a>
+                  </td>
                   <td>
-                    A Unicode code point in the ranges 
+                    A Unicode code point in the ranges
                     <span class="monoplain">U+0000</span> to <span class="monoplain">U+D7FF</span>
                     and <span class="monoplain">U+E000</span> to <span class="monoplain">U+10FFFF</span>
-                    corresponding to the value encoded by the eight hexadecimal digits 
+                    corresponding to the value encoded by the eight hexadecimal digits
                     interpreted from most significant to least significant digit.
                   </td>
                 </tr>
@@ -11723,12 +11719,12 @@ _:x rdf:type xsd:decimal .
               </tbody>
             </table>
           </li>
-          <li> 
+          <li>
             <p>
               A <dfn>reserved character escape sequence</dfn> consists of a
               <code class="monoplain">\</code>
               followed by one of these characters <code>~.-!$&amp;'()*+,;=/?#@%_</code>,
-              and represents the character to the right of the  
+              and represents the character to the right of the
               <code class="monoplain">\</code>.
             </p>
           </li>
@@ -11793,7 +11789,7 @@ _:x rdf:type xsd:decimal .
             are substituted for the escape sequence.
           </li>
           <li>
-            Scanning of the sequence of Unicode code points continues from the code point 
+            Scanning of the sequence of Unicode code points continues from the code point
             immediately following the substituted escape sequence.
           </li>
         </ol>
@@ -11842,7 +11838,7 @@ _:x rdf:type xsd:decimal .
           decoded during processing.
           A term written as <code>&lt;http://a.example/%66oo-bar&gt;</code>
           in Turtle designates the IRI <code>http://a.example/%66oo-bar</code>
-          and not IRI <code>http://a.example/foo-bar</code>.
+          and not the IRI <code>http://a.example/foo-bar</code>.
           A term written as <code>ex:%66oo-bar</code> with a prefix
           <code>PREFIX ex: &lt;http://a.example/&gt;</code>
           also designates the IRI <code>http://a.example/%66oo-bar</code>.</p>
@@ -11861,7 +11857,7 @@ _:x rdf:type xsd:decimal .
         </blockquote>
         <p>is the token sequence variable '<code>?a</code>', an IRI
           '<code>&lt;?b&amp;&amp;?c&gt;</code>', and variable '<code>?d</code>', not an expression
-          involving the operator '<code>&amp;&</code>' connecting two expression using
+          involving the operator '<code>&amp;&amp;</code>' connecting two expressions using
           '<code>&lt;</code>' (less than) and '<code>&gt;</code>' (greater than).</p>
       </section>
       <section id="grammarComments">
@@ -11882,7 +11878,7 @@ _:x rdf:type xsd:decimal .
           <code>&lt;abc##def&gt;</code> must not.</p>
         <p>Base IRIs declared with the <span class="token">BASE</span> keyword must be absolute
           IRIs. A prefix declared with the <span class="token">PREFIX</span> keyword may not be
-          re-declared in the same query. See section 4.1.1, 
+          re-declared in the same query. See section 4.1.1,
           <a href="#QSynIRI">Syntax of IRI Terms</a>, for a description of <span class="token">BASE</span> and
           <span class="token">PREFIX</span>.</p>
       </section>
@@ -11917,7 +11913,7 @@ _:x rdf:type xsd:decimal .
 
       <section id="sparqlGrammar">
         <h3>Grammar</h3>
-        <p>The EBNF notation used in the grammar is defined in 
+        <p>The EBNF notation used in the grammar is defined in
           Extensible Markup Language (XML) 1.1 [[XML11]]
           section 6 <a data-cite="xml11#sec-notation">Notation</a>.</p>
         <p>
@@ -12004,9 +12000,9 @@ _:x rdf:type xsd:decimal .
           </li>
           <li>
             Aggregate functions can be one of the
-            <a href="#rAggregate">built-in keywords for aggregates</a> 
+            <a href="#rAggregate">built-in keywords for aggregates</a>
             or a custom aggregate, which is syntactically a <a href="#rFunctionCall">function
-              call</a>. Aggregate functions may only be used in 
+              call</a>. Aggregate functions may only be used in
             <a href="#rSelectClause">SELECT</a>, <a href="#rHavingClause">HAVING</a>
             and <a href="#rOrderClause">ORDER BY</a> clauses.
           </li>
@@ -13770,16 +13766,16 @@ _:x rdf:type xsd:decimal .
 
     <section id="conformance">
       <h2>Conformance</h2>
-      <p>See Section <a href="#grammar">19 SPARQL Grammar</a> regarding conformance of 
-        <a>SPARQL query strings</a>, and section 
-        <a href="#QueryForms">16 Query Forms</a> for conformance of query results. 
-        See section <a href="#mediaType">22. Internet Media Type</a> for conformance 
+      <p>See Section <a href="#grammar">19 SPARQL Grammar</a> regarding conformance of
+        <a>SPARQL query strings</a>, and section
+        <a href="#QueryForms">16 Query Forms</a> for conformance of query results.
+        See section <a href="#mediaType">22. Internet Media Type</a> for conformance
         to the application/sparql-query media type.</p>
       <p>This specification is intended for use in conjunction with the [[[SPARQL11-PROTOCOL]]]
         [[SPARQL11-PROTOCOL]], the [[[RDF-SPARQL-XMLRES]]] [[RDF-SPARQL-XMLRES]], the
         [[[SPARQL11-RESULTS-JSON]]] [[SPARQL11-RESULTS-JSON]] and the [[[SPARQL11-RESULTS-CSV-TSV]]]
         [[SPARQL11-RESULTS-CSV-TSV]]. See those specifications for their conformance criteria.</p>
-      <p>Note that the SPARQL protocol describes a means for conveying SPARQL queries to an SPARQL
+      <p>Note that the SPARQL protocol describes a means for conveying SPARQL queries to a SPARQL
         query processing service and returning the query results to the entity that requested
         them.</p>
     </section>
@@ -13788,7 +13784,7 @@ _:x rdf:type xsd:decimal .
       <h2>Internet Media Type and File Extension</h2>
       <p>The Internet Media Type (formerly known as MIME Type) for the SPARQL Query Language is
         "<code>application/sparql-query</code>".</p>
-      <p>It is recommended that sparql query files have the extension ".rq" (lowercase) on all
+      <p>It is recommended that SPARQL query files have the extension ".rq" (lowercase) on all
         platforms.</p>
       <div class="mediatype"><div id="mime"></div>
         <dl>
@@ -13835,7 +13831,7 @@ _:x rdf:type xsd:decimal .
           <dd>The SPARQL 'BASE &lt;IRIref&gt;' term can change the current base URI for relative
             IRIrefs in the query language that are used sequentially later in the document.</dd>
           <dt>Contact for further information:</dt>
-          <dd>RDF & SPARQL Working Group &lt;public-rdf-star-wg@w3.org&gt;</dd>
+          <dd>RDF &amp; SPARQL Working Group &lt;public-rdf-star-wg@w3.org&gt;</dd>
           <dt>Intended usage:</dt>
           <dd>COMMON</dd>
           <dt>Restrictions on usage:</dt>
@@ -13846,7 +13842,7 @@ _:x rdf:type xsd:decimal .
         </dl>
       </div>
     </section>
-    
+
     <section id="changes-1-1" class="appendix informative">
       <h2>Changes between SPARQL 1.1 Query Language and SPARQL 1.2 Query Language</h2>
       <ul>
@@ -13860,17 +13856,17 @@ _:x rdf:type xsd:decimal .
                   <a href="#func-triple-terms" class="sectionRef"></a>:
                   `TRIPLE`, `isTRIPLE`, `SUBJECT`, `PREDICATE`, `OBJECT`.</li>
                 <li>Update grammar for literal <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a> syntax.</li>
-                <li>Update grammar for `VERSION` declaration and a <a href="#syntaxVersionAnnouncement" class="sectionRef">new 
+                <li>Update grammar for `VERSION` declaration and a <a href="#syntaxVersionAnnouncement" class="sectionRef">new
                   section</a> to describe its use.</li>
-                <li>Add functions related to 
+                <li>Add functions related to
                   <a data-cite="RDF12-CONCEPTS#dfn-language-tag">language tag</a> and
                   <a data-cite="RDF12-CONCEPTS#dfn-base-direction">base direction</a>:
                   `LANGDIR`, `hasLANG`, `hasLANGDIR`, and `STRLANGDIR`.</li>
-                <li>Define parser input as being an 
+                <li>Define parser input as being an
                   <a data-cite="RDF12-CONCEPTS#dfn-rdf-string">RDF string</a>.</li>
                 <li>Exclude Unicode surrogates from Unicode escape sequences.</li>
                 <li>Remove concepts of plain and simple literals, in favor of explicit mentions of `xsd:string`.</li>
-                <li>Migrate XML Schema references to 1.1. 
+                <li>Migrate XML Schema references to 1.1.
                   Note that for datatypes involving years, the year 1 BCE is represented by `0000` and not as `-0001`.
                   See the note about the
                   <a data-cite="XMLSCHEMA11-2#dateTime-value-space">date/timeSevenPropertyModel</a>
@@ -13879,7 +13875,7 @@ _:x rdf:type xsd:decimal .
                 <li>Define `EBV` as a functional form.</li>
                 <li>Forbid duplicated variables in `VALUES`.</li>
                 <li>Add in-between term type `ORDER BY` support for triple terms in <a href="#modOrderBy" class="sectionRef"></a>.</li>
-                <li>Fix the previously informal definition of `EXISTS` by adding a formal definition in 
+                <li>Fix the previously informal definition of `EXISTS` by adding a formal definition in
                   <a href="#func-filter-exists" class="sectionRef"></a>, which includes extending the
                   <a href="#defn_eval" class="evalFct">`eval`</a> function with a solution mapping <var>μ<sub>ctx</sub></var>
                   as a third argument.</li>
@@ -13887,8 +13883,8 @@ _:x rdf:type xsd:decimal .
                   expand the definition to cover literal arguments of differing datatypes where the
                   values are known to be equal or not equal.</li>
                 <li>Expand the restriction on the use of `*` projection on queries that have implicit grouping.</li>
-                <li>Change escape sequence processing to be processed during parsing, not before. 
-                  This aligns SPARQL with 
+                <li>Change escape sequence processing to be processed during parsing, not before.
+                  This aligns SPARQL with
                   <a data-cite="RDF12-TURTLE#sec-escapes">escape sequences in Turtle</a>.
                 </li>
                 <li>
@@ -13919,7 +13915,7 @@ _:x rdf:type xsd:decimal .
                 <li>Improve definition of `Group` operator in <a href="#aggregateAlgebra" class="sectionRef"></a>.</li>
                 <li>Move definitions of `Flatten` and `Card` to <a href="#setFunctions" class="sectionRef"></a>.</li>
                 <li>Improve definitions in <a href="#initDefinitions" class="sectionRef"></a>.</li>
-                <li>Fix algorithm for translation `SELECT` expressions <a href="#sparqlSelectExpressions" class="sectionRef"></a>.</li>
+                <li>Fix algorithm for translating `SELECT` expressions in <a href="#sparqlSelectExpressions" class="sectionRef"></a>.</li>
                 <li>Clarify the use of ToList in algebra expressions in <a href="#translation" class="sectionRef"></a>.</li>
                 <li>Add an explicit definition of the algebraic syntax
                   (<a href="#algebraicSyntax" class="sectionRef"></a>) into which the AST
